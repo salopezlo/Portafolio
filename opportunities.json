@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T01:32:39.893956",
-  "market_date": "2026-12-25",
+  "generated_at": "2026-12-26T01:29:52.112465",
+  "market_date": "2026-12-26",
   "total_scanned": 49,
   "top5": [
     {
@@ -9,13 +9,13 @@
       "risk": "speculative",
       "score": {
         "total": 4.3,
-        "tech": 3.0,
+        "tech": 3.1,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 10,
           "range52": 9.16,
-          "momentum": 5.03
+          "momentum": 5.805
         }
       },
       "price": {
@@ -28,423 +28,17 @@
         "range52pct": 8.4,
         "h52": 269.11,
         "l52": 146.32,
-        "mom5": -0.06,
+        "mom5": -1.61,
         "volume": 3993796,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:31:09.241535"
-    },
-    {
-      "ticker": "SLV",
-      "name": "iShares Silver Trust",
-      "risk": "etf",
-      "score": {
-        "total": 4.2,
-        "tech": 2.7,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 7.56,
-          "range52": 9.49,
-          "momentum": 4.935
-        }
-      },
-      "price": {
-        "ticker": "SLV",
-        "name": "iShares Silver Trust",
-        "exchange": "PCX",
-        "price": 38.3,
-        "change_pct": -17.9,
-        "dip30": 15.12,
-        "range52pct": 5.1,
-        "h52": 109.83,
-        "l52": 34.48,
-        "mom5": 0.13,
-        "volume": 7671006,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:02.684987"
+      "updated_at": "2026-12-26T01:28:20.402423"
     },
     {
       "ticker": "NOW",
       "name": "ServiceNow, Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 4.2,
-        "tech": 2.8,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 10,
-          "range52": 9.290000000000001,
-          "momentum": 2.135
-        }
-      },
-      "price": {
-        "ticker": "NOW",
-        "name": "ServiceNow, Inc.",
-        "exchange": "NYQ",
-        "price": 80.26,
-        "change_pct": -21.9,
-        "dip30": 21.51,
-        "range52pct": 7.1,
-        "h52": 159.5,
-        "l52": 74.24,
-        "mom5": 5.73,
-        "volume": 6882609,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:31:23.079639"
-    },
-    {
-      "ticker": "IBIT",
-      "name": "iShares Bitcoin Trust ETF",
-      "risk": "etf",
-      "score": {
-        "total": 4.1,
-        "tech": 2.5,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 10,
-          "range52": 8.709999999999999,
-          "momentum": 0
-        }
-      },
-      "price": {
-        "ticker": "IBIT",
-        "name": "iShares Bitcoin Trust ETF",
-        "exchange": "NGM",
-        "price": 28.1,
-        "change_pct": -33.48,
-        "dip30": 30.38,
-        "range52pct": 12.9,
-        "h52": 55.6,
-        "l52": 24.02,
-        "mom5": 13.49,
-        "volume": 66728140,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:06.147276"
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 4.1,
-        "tech": 2.4,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 7.46,
-          "range52": 8.85,
-          "momentum": 3.01
-        }
-      },
-      "price": {
-        "ticker": "ADBE",
-        "name": "Adobe Inc.",
-        "exchange": "NMS",
-        "price": 209.3,
-        "change_pct": -11.91,
-        "dip30": 14.92,
-        "range52pct": 11.5,
-        "h52": 356.68,
-        "l52": 190.12,
-        "mom5": 3.98,
-        "volume": 2193980,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:31:18.512629"
-    }
-  ],
-  "by_risk": {
-    "etf": [
-      {
-        "ticker": "SLV",
-        "name": "iShares Silver Trust",
-        "risk": "etf",
-        "score": {
-          "total": 4.2,
-          "tech": 2.7,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 7.56,
-            "range52": 9.49,
-            "momentum": 4.935
-          }
-        },
-        "price": {
-          "ticker": "SLV",
-          "name": "iShares Silver Trust",
-          "exchange": "PCX",
-          "price": 38.3,
-          "change_pct": -17.9,
-          "dip30": 15.12,
-          "range52pct": 5.1,
-          "h52": 109.83,
-          "l52": 34.48,
-          "mom5": 0.13,
-          "volume": 7671006,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2026-12-25T01:30:02.684987"
-      },
-      {
-        "ticker": "IBIT",
-        "name": "iShares Bitcoin Trust ETF",
-        "risk": "etf",
-        "score": {
-          "total": 4.1,
-          "tech": 2.5,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 10,
-            "range52": 8.709999999999999,
-            "momentum": 0
-          }
-        },
-        "price": {
-          "ticker": "IBIT",
-          "name": "iShares Bitcoin Trust ETF",
-          "exchange": "NGM",
-          "price": 28.1,
-          "change_pct": -33.48,
-          "dip30": 30.38,
-          "range52pct": 12.9,
-          "h52": 55.6,
-          "l52": 24.02,
-          "mom5": 13.49,
-          "volume": 66728140,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2026-12-25T01:30:06.147276"
-      },
-      {
-        "ticker": "GLD",
-        "name": "SPDR Gold Shares",
-        "risk": "etf",
-        "score": {
-          "total": 4.0,
-          "tech": 2.0,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 3.235,
-            "range52": 9.059999999999999,
-            "momentum": 5.395
-          }
-        },
-        "price": {
-          "ticker": "GLD",
-          "name": "SPDR Gold Shares",
-          "exchange": "PCX",
-          "price": 332.44,
-          "change_pct": -8.96,
-          "dip30": 6.47,
-          "range52pct": 9.4,
-          "h52": 509.7,
-          "l52": 313.96,
-          "mom5": -0.79,
-          "volume": 2932909,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2026-12-25T01:30:02.120822"
-      },
-      {
-        "ticker": "VWO",
-        "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
-        "risk": "etf",
-        "score": {
-          "total": 3.9,
-          "tech": 1.9,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 3.455,
-            "range52": 8.16,
-            "momentum": 5.065
-          }
-        },
-        "price": {
-          "ticker": "VWO",
-          "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
-          "exchange": "PCX",
-          "price": 52.53,
-          "change_pct": -8.2,
-          "dip30": 6.91,
-          "range52pct": 18.4,
-          "h52": 61.54,
-          "l52": 50.5,
-          "mom5": -0.13,
-          "volume": 8998661,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2026-12-25T01:30:08.451129"
-      },
-      {
-        "ticker": "SOXX",
-        "name": "iShares Semiconductor ETF",
-        "risk": "etf",
-        "score": {
-          "total": 3.8,
-          "tech": 1.7,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 4.27,
-            "range52": 6.5,
-            "momentum": 3.2
-          }
-        },
-        "price": {
-          "ticker": "SOXX",
-          "name": "iShares Semiconductor ETF",
-          "exchange": "NGM",
-          "price": 141.76,
-          "change_pct": -8.78,
-          "dip30": 8.54,
-          "range52pct": 35.0,
-          "h52": 218.65,
-          "l52": 100.37,
-          "mom5": 3.6,
-          "volume": 11293101,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2026-12-25T01:30:03.266123"
-      }
-    ],
-    "mega": [],
-    "large": [],
-    "speculative": [
-      {
-        "ticker": "CRM",
-        "name": "Salesforce, Inc.",
-        "risk": "speculative",
-        "score": {
-          "total": 4.3,
-          "tech": 3.0,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 10,
-            "range52": 9.16,
-            "momentum": 5.03
-          }
-        },
-        "price": {
-          "ticker": "CRM",
-          "name": "Salesforce, Inc.",
-          "exchange": "NYQ",
-          "price": 156.67,
-          "change_pct": -28.14,
-          "dip30": 28.08,
-          "range52pct": 8.4,
-          "h52": 269.11,
-          "l52": 146.32,
-          "mom5": -0.06,
-          "volume": 3993796,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2026-12-25T01:31:09.241535"
-      },
-      {
-        "ticker": "NOW",
-        "name": "ServiceNow, Inc.",
-        "risk": "speculative",
-        "score": {
-          "total": 4.2,
-          "tech": 2.8,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 10,
-            "range52": 9.290000000000001,
-            "momentum": 2.135
-          }
-        },
-        "price": {
-          "ticker": "NOW",
-          "name": "ServiceNow, Inc.",
-          "exchange": "NYQ",
-          "price": 80.26,
-          "change_pct": -21.9,
-          "dip30": 21.51,
-          "range52pct": 7.1,
-          "h52": 159.5,
-          "l52": 74.24,
-          "mom5": 5.73,
-          "volume": 6882609,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2026-12-25T01:31:23.079639"
-      },
-      {
-        "ticker": "ADBE",
-        "name": "Adobe Inc.",
-        "risk": "speculative",
-        "score": {
-          "total": 4.1,
-          "tech": 2.4,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 7.46,
-            "range52": 8.85,
-            "momentum": 3.01
-          }
-        },
-        "price": {
-          "ticker": "ADBE",
-          "name": "Adobe Inc.",
-          "exchange": "NMS",
-          "price": 209.3,
-          "change_pct": -11.91,
-          "dip30": 14.92,
-          "range52pct": 11.5,
-          "h52": 356.68,
-          "l52": 190.12,
-          "mom5": 3.98,
-          "volume": 2193980,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2026-12-25T01:31:18.512629"
-      }
-    ]
-  },
-  "all_results": [
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
       "risk": "speculative",
       "score": {
         "total": 4.3,
@@ -453,74 +47,8 @@
         "analyst": 5.0,
         "detail": {
           "dip": 10,
-          "range52": 9.16,
-          "momentum": 5.03
-        }
-      },
-      "price": {
-        "ticker": "CRM",
-        "name": "Salesforce, Inc.",
-        "exchange": "NYQ",
-        "price": 156.67,
-        "change_pct": -28.14,
-        "dip30": 28.08,
-        "range52pct": 8.4,
-        "h52": 269.11,
-        "l52": 146.32,
-        "mom5": -0.06,
-        "volume": 3993796,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:31:09.241535"
-    },
-    {
-      "ticker": "SLV",
-      "name": "iShares Silver Trust",
-      "risk": "etf",
-      "score": {
-        "total": 4.2,
-        "tech": 2.7,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 7.56,
-          "range52": 9.49,
-          "momentum": 4.935
-        }
-      },
-      "price": {
-        "ticker": "SLV",
-        "name": "iShares Silver Trust",
-        "exchange": "PCX",
-        "price": 38.3,
-        "change_pct": -17.9,
-        "dip30": 15.12,
-        "range52pct": 5.1,
-        "h52": 109.83,
-        "l52": 34.48,
-        "mom5": 0.13,
-        "volume": 7671006,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:02.684987"
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 4.2,
-        "tech": 2.8,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 10,
           "range52": 9.290000000000001,
-          "momentum": 2.135
+          "momentum": 4.29
         }
       },
       "price": {
@@ -533,27 +61,60 @@
         "range52pct": 7.1,
         "h52": 159.5,
         "l52": 74.24,
-        "mom5": 5.73,
+        "mom5": 1.42,
         "volume": 6882609,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:31:23.079639"
+      "updated_at": "2026-12-26T01:28:34.467289"
+    },
+    {
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "risk": "etf",
+      "score": {
+        "total": 4.2,
+        "tech": 2.8,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 7.56,
+          "range52": 9.49,
+          "momentum": 6.26
+        }
+      },
+      "price": {
+        "ticker": "SLV",
+        "name": "iShares Silver Trust",
+        "exchange": "PCX",
+        "price": 38.3,
+        "change_pct": -17.9,
+        "dip30": 15.12,
+        "range52pct": 5.1,
+        "h52": 109.83,
+        "l52": 34.48,
+        "mom5": -2.52,
+        "volume": 7671006,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:12.676798"
     },
     {
       "ticker": "IBIT",
       "name": "iShares Bitcoin Trust ETF",
       "risk": "etf",
       "score": {
-        "total": 4.1,
-        "tech": 2.5,
+        "total": 4.2,
+        "tech": 2.6,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 10,
           "range52": 8.709999999999999,
-          "momentum": 0
+          "momentum": 1.065
         }
       },
       "price": {
@@ -566,17 +127,17 @@
         "range52pct": 12.9,
         "h52": 55.6,
         "l52": 24.02,
-        "mom5": 13.49,
+        "mom5": 7.87,
         "volume": 66728140,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:06.147276"
+      "updated_at": "2026-12-26T01:27:16.104233"
     },
     {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
       "risk": "speculative",
       "score": {
         "total": 4.1,
@@ -584,75 +145,9 @@
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
-          "dip": 7.46,
-          "range52": 8.85,
-          "momentum": 3.01
-        }
-      },
-      "price": {
-        "ticker": "ADBE",
-        "name": "Adobe Inc.",
-        "exchange": "NMS",
-        "price": 209.3,
-        "change_pct": -11.91,
-        "dip30": 14.92,
-        "range52pct": 11.5,
-        "h52": 356.68,
-        "l52": 190.12,
-        "mom5": 3.98,
-        "volume": 2193980,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:31:18.512629"
-    },
-    {
-      "ticker": "GLD",
-      "name": "SPDR Gold Shares",
-      "risk": "etf",
-      "score": {
-        "total": 4.0,
-        "tech": 2.0,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 3.235,
-          "range52": 9.059999999999999,
-          "momentum": 5.395
-        }
-      },
-      "price": {
-        "ticker": "GLD",
-        "name": "SPDR Gold Shares",
-        "exchange": "PCX",
-        "price": 332.44,
-        "change_pct": -8.96,
-        "dip30": 6.47,
-        "range52pct": 9.4,
-        "h52": 509.7,
-        "l52": 313.96,
-        "mom5": -0.79,
-        "volume": 2932909,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:02.120822"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "risk": "speculative",
-      "score": {
-        "total": 4.0,
-        "tech": 2.1,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
           "dip": 7.33,
           "range52": 8.120000000000001,
-          "momentum": 0
+          "momentum": 3.525
         }
       },
       "price": {
@@ -665,126 +160,466 @@
         "range52pct": 18.8,
         "h52": 243.37,
         "l52": 118.25,
-        "mom5": 15.05,
+        "mom5": 2.95,
         "volume": 116821516,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:22.254015"
-    },
-    {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "risk": "speculative",
-      "score": {
-        "total": 4.0,
-        "tech": 2.2,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 7.075,
-          "range52": 7.38,
-          "momentum": 2.795
-        }
+      "updated_at": "2026-12-26T01:27:33.221982"
+    }
+  ],
+  "by_risk": {
+    "etf": [
+      {
+        "ticker": "SLV",
+        "name": "iShares Silver Trust",
+        "risk": "etf",
+        "score": {
+          "total": 4.2,
+          "tech": 2.8,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 7.56,
+            "range52": 9.49,
+            "momentum": 6.26
+          }
+        },
+        "price": {
+          "ticker": "SLV",
+          "name": "iShares Silver Trust",
+          "exchange": "PCX",
+          "price": 38.3,
+          "change_pct": -17.9,
+          "dip30": 15.12,
+          "range52pct": 5.1,
+          "h52": 109.83,
+          "l52": 34.48,
+          "mom5": -2.52,
+          "volume": 7671006,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2026-12-26T01:27:12.676798"
       },
-      "price": {
-        "ticker": "TSM",
-        "name": "Taiwan Semiconductor Manufacturing Company Limited",
-        "exchange": "NYQ",
-        "price": 348.11,
-        "change_pct": -15.78,
-        "dip30": 14.15,
-        "range52pct": 26.2,
-        "h52": 487.47,
-        "l52": 298.52,
-        "mom5": 4.41,
-        "volume": 4008874,
-        "market_cap": 0
+      {
+        "ticker": "IBIT",
+        "name": "iShares Bitcoin Trust ETF",
+        "risk": "etf",
+        "score": {
+          "total": 4.2,
+          "tech": 2.6,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 10,
+            "range52": 8.709999999999999,
+            "momentum": 1.065
+          }
+        },
+        "price": {
+          "ticker": "IBIT",
+          "name": "iShares Bitcoin Trust ETF",
+          "exchange": "NGM",
+          "price": 28.1,
+          "change_pct": -33.48,
+          "dip30": 30.38,
+          "range52pct": 12.9,
+          "h52": 55.6,
+          "l52": 24.02,
+          "mom5": 7.87,
+          "volume": 66728140,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2026-12-26T01:27:16.104233"
       },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:31:41.395107"
-    },
-    {
-      "ticker": "UNH",
-      "name": "UnitedHealth Group Incorporated",
-      "risk": "speculative",
-      "score": {
-        "total": 4.0,
-        "tech": 2.0,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 7.485,
-          "range52": 5.41,
-          "momentum": 3.31
-        }
+      {
+        "ticker": "GLD",
+        "name": "SPDR Gold Shares",
+        "risk": "etf",
+        "score": {
+          "total": 4.0,
+          "tech": 2.1,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 3.235,
+            "range52": 9.059999999999999,
+            "momentum": 5.995
+          }
+        },
+        "price": {
+          "ticker": "GLD",
+          "name": "SPDR Gold Shares",
+          "exchange": "PCX",
+          "price": 332.44,
+          "change_pct": -8.96,
+          "dip30": 6.47,
+          "range52pct": 9.4,
+          "h52": 509.7,
+          "l52": 313.96,
+          "mom5": -1.99,
+          "volume": 2932909,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2026-12-26T01:27:12.127266"
       },
-      "price": {
-        "ticker": "UNH",
-        "name": "UnitedHealth Group Incorporated",
-        "exchange": "NYQ",
-        "price": 350.35,
-        "change_pct": -13.05,
-        "dip30": 14.97,
-        "range52pct": 45.9,
-        "h52": 461.62,
-        "l52": 255.97,
-        "mom5": 3.38,
-        "volume": 2049338,
-        "market_cap": 0
+      {
+        "ticker": "SOXX",
+        "name": "iShares Semiconductor ETF",
+        "risk": "etf",
+        "score": {
+          "total": 4.0,
+          "tech": 2.0,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 4.27,
+            "range52": 6.5,
+            "momentum": 7.359999999999999
+          }
+        },
+        "price": {
+          "ticker": "SOXX",
+          "name": "iShares Semiconductor ETF",
+          "exchange": "NGM",
+          "price": 141.76,
+          "change_pct": -8.78,
+          "dip30": 8.54,
+          "range52pct": 35.0,
+          "h52": 218.65,
+          "l52": 100.37,
+          "mom5": -4.72,
+          "volume": 11293101,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2026-12-26T01:27:13.256329"
       },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:32:00.481676"
-    },
-    {
-      "ticker": "VWO",
-      "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
-      "risk": "etf",
-      "score": {
-        "total": 3.9,
-        "tech": 1.9,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 3.455,
-          "range52": 8.16,
-          "momentum": 5.065
-        }
-      },
-      "price": {
+      {
         "ticker": "VWO",
         "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
-        "exchange": "PCX",
-        "price": 52.53,
-        "change_pct": -8.2,
-        "dip30": 6.91,
-        "range52pct": 18.4,
-        "h52": 61.54,
-        "l52": 50.5,
-        "mom5": -0.13,
-        "volume": 8998661,
+        "risk": "etf",
+        "score": {
+          "total": 3.9,
+          "tech": 2.0,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 3.455,
+            "range52": 8.16,
+            "momentum": 6.27
+          }
+        },
+        "price": {
+          "ticker": "VWO",
+          "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
+          "exchange": "PCX",
+          "price": 52.53,
+          "change_pct": -8.2,
+          "dip30": 6.91,
+          "range52pct": 18.4,
+          "h52": 61.54,
+          "l52": 50.5,
+          "mom5": -2.54,
+          "volume": 8998661,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2026-12-26T01:27:18.426785"
+      }
+    ],
+    "mega": [],
+    "large": [],
+    "speculative": [
+      {
+        "ticker": "CRM",
+        "name": "Salesforce, Inc.",
+        "risk": "speculative",
+        "score": {
+          "total": 4.3,
+          "tech": 3.1,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 10,
+            "range52": 9.16,
+            "momentum": 5.805
+          }
+        },
+        "price": {
+          "ticker": "CRM",
+          "name": "Salesforce, Inc.",
+          "exchange": "NYQ",
+          "price": 156.67,
+          "change_pct": -28.14,
+          "dip30": 28.08,
+          "range52pct": 8.4,
+          "h52": 269.11,
+          "l52": 146.32,
+          "mom5": -1.61,
+          "volume": 3993796,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2026-12-26T01:28:20.402423"
+      },
+      {
+        "ticker": "NOW",
+        "name": "ServiceNow, Inc.",
+        "risk": "speculative",
+        "score": {
+          "total": 4.3,
+          "tech": 3.0,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 10,
+            "range52": 9.290000000000001,
+            "momentum": 4.29
+          }
+        },
+        "price": {
+          "ticker": "NOW",
+          "name": "ServiceNow, Inc.",
+          "exchange": "NYQ",
+          "price": 80.26,
+          "change_pct": -21.9,
+          "dip30": 21.51,
+          "range52pct": 7.1,
+          "h52": 159.5,
+          "l52": 74.24,
+          "mom5": 1.42,
+          "volume": 6882609,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2026-12-26T01:28:34.467289"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "risk": "speculative",
+        "score": {
+          "total": 4.1,
+          "tech": 2.4,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 7.33,
+            "range52": 8.120000000000001,
+            "momentum": 3.525
+          }
+        },
+        "price": {
+          "ticker": "NVDA",
+          "name": "NVIDIA Corporation",
+          "exchange": "NMS",
+          "price": 141.83,
+          "change_pct": -18.36,
+          "dip30": 14.66,
+          "range52pct": 18.8,
+          "h52": 243.37,
+          "l52": 118.25,
+          "mom5": 2.95,
+          "volume": 116821516,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2026-12-26T01:27:33.221982"
+      }
+    ]
+  },
+  "all_results": [
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 4.3,
+        "tech": 3.1,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 10,
+          "range52": 9.16,
+          "momentum": 5.805
+        }
+      },
+      "price": {
+        "ticker": "CRM",
+        "name": "Salesforce, Inc.",
+        "exchange": "NYQ",
+        "price": 156.67,
+        "change_pct": -28.14,
+        "dip30": 28.08,
+        "range52pct": 8.4,
+        "h52": 269.11,
+        "l52": 146.32,
+        "mom5": -1.61,
+        "volume": 3993796,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:08.451129"
+      "updated_at": "2026-12-26T01:28:20.402423"
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 4.3,
+        "tech": 3.0,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 10,
+          "range52": 9.290000000000001,
+          "momentum": 4.29
+        }
+      },
+      "price": {
+        "ticker": "NOW",
+        "name": "ServiceNow, Inc.",
+        "exchange": "NYQ",
+        "price": 80.26,
+        "change_pct": -21.9,
+        "dip30": 21.51,
+        "range52pct": 7.1,
+        "h52": 159.5,
+        "l52": 74.24,
+        "mom5": 1.42,
+        "volume": 6882609,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:28:34.467289"
+    },
+    {
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "risk": "etf",
+      "score": {
+        "total": 4.2,
+        "tech": 2.8,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 7.56,
+          "range52": 9.49,
+          "momentum": 6.26
+        }
+      },
+      "price": {
+        "ticker": "SLV",
+        "name": "iShares Silver Trust",
+        "exchange": "PCX",
+        "price": 38.3,
+        "change_pct": -17.9,
+        "dip30": 15.12,
+        "range52pct": 5.1,
+        "h52": 109.83,
+        "l52": 34.48,
+        "mom5": -2.52,
+        "volume": 7671006,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:12.676798"
+    },
+    {
+      "ticker": "IBIT",
+      "name": "iShares Bitcoin Trust ETF",
+      "risk": "etf",
+      "score": {
+        "total": 4.2,
+        "tech": 2.6,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 10,
+          "range52": 8.709999999999999,
+          "momentum": 1.065
+        }
+      },
+      "price": {
+        "ticker": "IBIT",
+        "name": "iShares Bitcoin Trust ETF",
+        "exchange": "NGM",
+        "price": 28.1,
+        "change_pct": -33.48,
+        "dip30": 30.38,
+        "range52pct": 12.9,
+        "h52": 55.6,
+        "l52": 24.02,
+        "mom5": 7.87,
+        "volume": 66728140,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:16.104233"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "risk": "speculative",
+      "score": {
+        "total": 4.1,
+        "tech": 2.4,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 7.33,
+          "range52": 8.120000000000001,
+          "momentum": 3.525
+        }
+      },
+      "price": {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "exchange": "NMS",
+        "price": 141.83,
+        "change_pct": -18.36,
+        "dip30": 14.66,
+        "range52pct": 18.8,
+        "h52": 243.37,
+        "l52": 118.25,
+        "mom5": 2.95,
+        "volume": 116821516,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:33.221982"
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
       "risk": "speculative",
       "score": {
-        "total": 3.9,
-        "tech": 2.0,
+        "total": 4.1,
+        "tech": 2.4,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 8.9,
           "range52": 3.7700000000000005,
-          "momentum": 2.07
+          "momentum": 7.57
         }
       },
       "price": {
@@ -797,27 +632,126 @@
         "range52pct": 62.3,
         "h52": 658.52,
         "l52": 188.22,
-        "mom5": 5.86,
+        "mom5": -5.14,
         "volume": 9151990,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:59.033474"
+      "updated_at": "2026-12-26T01:28:11.011955"
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 4.1,
+        "tech": 2.4,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 7.46,
+          "range52": 8.85,
+          "momentum": 3.31
+        }
+      },
+      "price": {
+        "ticker": "ADBE",
+        "name": "Adobe Inc.",
+        "exchange": "NMS",
+        "price": 209.3,
+        "change_pct": -11.91,
+        "dip30": 14.92,
+        "range52pct": 11.5,
+        "h52": 356.68,
+        "l52": 190.12,
+        "mom5": 3.38,
+        "volume": 2193980,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:28:29.757066"
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "risk": "speculative",
+      "score": {
+        "total": 4.1,
+        "tech": 2.4,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 7.075,
+          "range52": 7.38,
+          "momentum": 6.255
+        }
+      },
+      "price": {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "exchange": "NYQ",
+        "price": 348.11,
+        "change_pct": -15.78,
+        "dip30": 14.15,
+        "range52pct": 26.2,
+        "h52": 487.47,
+        "l52": 298.52,
+        "mom5": -2.51,
+        "volume": 4008874,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:28:53.195481"
+    },
+    {
+      "ticker": "GLD",
+      "name": "SPDR Gold Shares",
+      "risk": "etf",
+      "score": {
+        "total": 4.0,
+        "tech": 2.1,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 3.235,
+          "range52": 9.059999999999999,
+          "momentum": 5.995
+        }
+      },
+      "price": {
+        "ticker": "GLD",
+        "name": "SPDR Gold Shares",
+        "exchange": "PCX",
+        "price": 332.44,
+        "change_pct": -8.96,
+        "dip30": 6.47,
+        "range52pct": 9.4,
+        "h52": 509.7,
+        "l52": 313.96,
+        "mom5": -1.99,
+        "volume": 2932909,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:12.127266"
     },
     {
       "ticker": "SOXX",
       "name": "iShares Semiconductor ETF",
       "risk": "etf",
       "score": {
-        "total": 3.8,
-        "tech": 1.7,
+        "total": 4.0,
+        "tech": 2.0,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 4.27,
           "range52": 6.5,
-          "momentum": 3.2
+          "momentum": 7.359999999999999
         }
       },
       "price": {
@@ -830,13 +764,178 @@
         "range52pct": 35.0,
         "h52": 218.65,
         "l52": 100.37,
-        "mom5": 3.6,
+        "mom5": -4.72,
         "volume": 11293101,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:03.266123"
+      "updated_at": "2026-12-26T01:27:13.256329"
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings plc",
+      "risk": "speculative",
+      "score": {
+        "total": 4.0,
+        "tech": 2.0,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 3.75,
+          "range52": 7.6,
+          "momentum": 7.029999999999999
+        }
+      },
+      "price": {
+        "ticker": "ARM",
+        "name": "Arm Holdings plc",
+        "exchange": "NMS",
+        "price": 184.79,
+        "change_pct": -9.13,
+        "dip30": 7.5,
+        "range52pct": 24.0,
+        "h52": 452.7,
+        "l52": 100.02,
+        "mom5": -4.06,
+        "volume": 2016601,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:28:48.461581"
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "risk": "speculative",
+      "score": {
+        "total": 4.0,
+        "tech": 2.2,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 7.485,
+          "range52": 5.41,
+          "momentum": 4.83
+        }
+      },
+      "price": {
+        "ticker": "UNH",
+        "name": "UnitedHealth Group Incorporated",
+        "exchange": "NYQ",
+        "price": 350.35,
+        "change_pct": -13.05,
+        "dip30": 14.97,
+        "range52pct": 45.9,
+        "h52": 461.62,
+        "l52": 255.97,
+        "mom5": 0.34,
+        "volume": 2049338,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:29:11.973580"
+    },
+    {
+      "ticker": "VWO",
+      "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
+      "risk": "etf",
+      "score": {
+        "total": 3.9,
+        "tech": 2.0,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 3.455,
+          "range52": 8.16,
+          "momentum": 6.27
+        }
+      },
+      "price": {
+        "ticker": "VWO",
+        "name": "Vanguard FTSE Emerging Markets Index Fund ETF Shares",
+        "exchange": "PCX",
+        "price": 52.53,
+        "change_pct": -8.2,
+        "dip30": 6.91,
+        "range52pct": 18.4,
+        "h52": 61.54,
+        "l52": 50.5,
+        "mom5": -2.54,
+        "volume": 8998661,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:18.426785"
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "risk": "speculative",
+      "score": {
+        "total": 3.9,
+        "tech": 1.8,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 2.78,
+          "range52": 8.24,
+          "momentum": 4.99
+        }
+      },
+      "price": {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "exchange": "NYQ",
+        "price": 120.04,
+        "change_pct": -6.5,
+        "dip30": 5.56,
+        "range52pct": 17.6,
+        "h52": 250.25,
+        "l52": 92.27,
+        "mom5": 0.02,
+        "volume": 9224696,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:28:25.074032"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "risk": "speculative",
+      "score": {
+        "total": 3.9,
+        "tech": 1.8,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 5.01,
+          "range52": 6.29,
+          "momentum": 3.24
+        }
+      },
+      "price": {
+        "ticker": "JPM",
+        "name": "JPMorgan Chase & Co.",
+        "exchange": "NYQ",
+        "price": 311.5,
+        "change_pct": -9.29,
+        "dip30": 10.02,
+        "range52pct": 37.1,
+        "h52": 366.5,
+        "l52": 279.1,
+        "mom5": 3.52,
+        "volume": 2155963,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:28:57.910582"
     },
     {
       "ticker": "BND",
@@ -850,7 +949,7 @@
         "detail": {
           "dip": 0.585,
           "range52": 8.01,
-          "momentum": 5.435
+          "momentum": 5.02
         }
       },
       "price": {
@@ -863,13 +962,13 @@
         "range52pct": 19.9,
         "h52": 75.23,
         "l52": 69.65,
-        "mom5": -0.87,
+        "mom5": -0.04,
         "volume": 7950433,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:06.720953"
+      "updated_at": "2026-12-26T01:27:16.681126"
     },
     {
       "ticker": "AGG",
@@ -883,7 +982,7 @@
         "detail": {
           "dip": 0.6,
           "range52": 7.970000000000001,
-          "momentum": 5.415
+          "momentum": 5.22
         }
       },
       "price": {
@@ -896,17 +995,17 @@
         "range52pct": 20.3,
         "h52": 101.46,
         "l52": 93.84,
-        "mom5": -0.83,
+        "mom5": -0.44,
         "volume": 7308695,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:07.300013"
+      "updated_at": "2026-12-26T01:27:17.276465"
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
       "risk": "speculative",
       "score": {
         "total": 3.8,
@@ -914,94 +1013,28 @@
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
-          "dip": 2.78,
-          "range52": 8.24,
-          "momentum": 1.6099999999999999
+          "dip": 5.465,
+          "range52": 4.41,
+          "momentum": 1.875
         }
       },
       "price": {
-        "ticker": "ORCL",
-        "name": "Oracle Corporation",
-        "exchange": "NYQ",
-        "price": 120.04,
-        "change_pct": -6.5,
-        "dip30": 5.56,
-        "range52pct": 17.6,
-        "h52": 250.25,
-        "l52": 92.27,
-        "mom5": 6.78,
-        "volume": 9224696,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:31:13.920467"
-    },
-    {
-      "ticker": "ARM",
-      "name": "Arm Holdings plc",
-      "risk": "speculative",
-      "score": {
-        "total": 3.8,
-        "tech": 1.5,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 3.75,
-          "range52": 7.6,
-          "momentum": 0.9000000000000004
-        }
-      },
-      "price": {
-        "ticker": "ARM",
-        "name": "Arm Holdings plc",
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
         "exchange": "NMS",
-        "price": 184.79,
-        "change_pct": -9.13,
-        "dip30": 7.5,
-        "range52pct": 24.0,
-        "h52": 452.7,
-        "l52": 100.02,
-        "mom5": 8.2,
-        "volume": 2016601,
+        "price": 466.63,
+        "change_pct": -10.46,
+        "dip30": 10.93,
+        "range52pct": 55.9,
+        "h52": 559.15,
+        "l52": 349.2,
+        "mom5": 6.25,
+        "volume": 7264202,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:31:36.805235"
-    },
-    {
-      "ticker": "JPM",
-      "name": "JPMorgan Chase & Co.",
-      "risk": "speculative",
-      "score": {
-        "total": 3.8,
-        "tech": 1.6,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 5.01,
-          "range52": 6.29,
-          "momentum": 1.665
-        }
-      },
-      "price": {
-        "ticker": "JPM",
-        "name": "JPMorgan Chase & Co.",
-        "exchange": "NYQ",
-        "price": 311.5,
-        "change_pct": -9.29,
-        "dip30": 10.02,
-        "range52pct": 37.1,
-        "h52": 366.5,
-        "l52": 279.1,
-        "mom5": 6.67,
-        "volume": 2155963,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:31:46.537687"
+      "updated_at": "2026-12-26T01:27:28.497236"
     },
     {
       "ticker": "HD",
@@ -1015,7 +1048,7 @@
         "detail": {
           "dip": 4.105,
           "range52": 5.41,
-          "momentum": 4.415
+          "momentum": 4.655
         }
       },
       "price": {
@@ -1028,13 +1061,13 @@
         "range52pct": 45.9,
         "h52": 397.63,
         "l52": 277.15,
-        "mom5": 1.17,
+        "mom5": 0.69,
         "volume": 1090880,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:32:05.400902"
+      "updated_at": "2026-12-26T01:29:16.667830"
     },
     {
       "ticker": "JNJ",
@@ -1048,7 +1081,7 @@
         "detail": {
           "dip": 4.9,
           "range52": 3.6399999999999997,
-          "momentum": 4.16
+          "momentum": 4.045
         }
       },
       "price": {
@@ -1061,93 +1094,27 @@
         "range52pct": 63.6,
         "h52": 290.25,
         "l52": 200.91,
-        "mom5": 1.68,
+        "mom5": 1.91,
         "volume": 1496921,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:32:23.897415"
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "risk": "speculative",
-      "score": {
-        "total": 3.7,
-        "tech": 1.3,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 5.465,
-          "range52": 4.41,
-          "momentum": 0
-        }
-      },
-      "price": {
-        "ticker": "MSFT",
-        "name": "Microsoft Corporation",
-        "exchange": "NMS",
-        "price": 466.63,
-        "change_pct": -10.46,
-        "dip30": 10.93,
-        "range52pct": 55.9,
-        "h52": 559.15,
-        "l52": 349.2,
-        "mom5": 10.5,
-        "volume": 7264202,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:17.661928"
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 3.7,
-        "tech": 1.2,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 3.675,
-          "range52": 4.99,
-          "momentum": 0.8799999999999999
-        }
-      },
-      "price": {
-        "ticker": "TSLA",
-        "name": "Tesla, Inc.",
-        "exchange": "NMS",
-        "price": 393.52,
-        "change_pct": 0.69,
-        "dip30": 7.35,
-        "range52pct": 50.1,
-        "h52": 489.09,
-        "l52": 297.38,
-        "mom5": 8.24,
-        "volume": 13762933,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:40.610705"
+      "updated_at": "2026-12-26T01:29:36.074009"
     },
     {
       "ticker": "XLK",
       "name": "State Street Technology Select Sector SPDR ETF",
       "risk": "etf",
       "score": {
-        "total": 3.6,
-        "tech": 0.9,
+        "total": 3.7,
+        "tech": 1.2,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.785,
           "range52": 4.66,
-          "momentum": 1.48
+          "momentum": 4.37
         }
       },
       "price": {
@@ -1160,60 +1127,27 @@
         "range52pct": 53.4,
         "h52": 203.25,
         "l52": 126.68,
-        "mom5": 7.04,
+        "mom5": 1.26,
         "volume": 3610134,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:03.847107"
-    },
-    {
-      "ticker": "XLF",
-      "name": "State Street Financial Select Sector SPDR ETF",
-      "risk": "etf",
-      "score": {
-        "total": 3.6,
-        "tech": 0.9,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 2.2,
-          "range52": 3.1900000000000004,
-          "momentum": 2.245
-        }
-      },
-      "price": {
-        "ticker": "XLF",
-        "name": "State Street Financial Select Sector SPDR ETF",
-        "exchange": "PCX",
-        "price": 56.1,
-        "change_pct": -4.32,
-        "dip30": 4.4,
-        "range52pct": 68.1,
-        "h52": 60.04,
-        "l52": 47.67,
-        "mom5": 5.51,
-        "volume": 12018740,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:04.425833"
+      "updated_at": "2026-12-26T01:27:13.832481"
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "risk": "speculative",
       "score": {
-        "total": 3.6,
-        "tech": 1.1,
+        "total": 3.7,
+        "tech": 1.3,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.18,
           "range52": 7.7299999999999995,
-          "momentum": 0
+          "momentum": 2.68
         }
       },
       "price": {
@@ -1226,13 +1160,211 @@
         "range52pct": 22.7,
         "h52": 408.61,
         "l52": 259.0,
-        "mom5": 10.12,
+        "mom5": 4.64,
         "volume": 13247148,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:31.422674"
+      "updated_at": "2026-12-26T01:27:42.621304"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 3.7,
+        "tech": 1.4,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 3.675,
+          "range52": 4.99,
+          "momentum": 2.675
+        }
+      },
+      "price": {
+        "ticker": "TSLA",
+        "name": "Tesla, Inc.",
+        "exchange": "NMS",
+        "price": 393.52,
+        "change_pct": 0.69,
+        "dip30": 7.35,
+        "range52pct": 50.1,
+        "h52": 489.09,
+        "l52": 297.38,
+        "mom5": 4.65,
+        "volume": 13762933,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:52.035028"
+    },
+    {
+      "ticker": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "risk": "etf",
+      "score": {
+        "total": 3.6,
+        "tech": 0.9,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 0.535,
+          "range52": 3.96,
+          "momentum": 3.99
+        }
+      },
+      "price": {
+        "ticker": "QQQ",
+        "name": "Invesco QQQ Trust",
+        "exchange": "NGM",
+        "price": 680.84,
+        "change_pct": -1.38,
+        "dip30": 1.07,
+        "range52pct": 60.4,
+        "h52": 762.86,
+        "l52": 555.6,
+        "mom5": 2.02,
+        "volume": 18437086,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:08.725754"
+    },
+    {
+      "ticker": "XLF",
+      "name": "State Street Financial Select Sector SPDR ETF",
+      "risk": "etf",
+      "score": {
+        "total": 3.6,
+        "tech": 1.0,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 2.2,
+          "range52": 3.1900000000000004,
+          "momentum": 3.295
+        }
+      },
+      "price": {
+        "ticker": "XLF",
+        "name": "State Street Financial Select Sector SPDR ETF",
+        "exchange": "PCX",
+        "price": 56.1,
+        "change_pct": -4.32,
+        "dip30": 4.4,
+        "range52pct": 68.1,
+        "h52": 60.04,
+        "l52": 47.67,
+        "mom5": 3.41,
+        "volume": 12018740,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:14.403388"
+    },
+    {
+      "ticker": "XLE",
+      "name": "State Street Energy Select Sector SPDR ETF",
+      "risk": "etf",
+      "score": {
+        "total": 3.6,
+        "tech": 0.9,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 2.215,
+          "range52": 3.0799999999999996,
+          "momentum": 2.11
+        }
+      },
+      "price": {
+        "ticker": "XLE",
+        "name": "State Street Energy Select Sector SPDR ETF",
+        "exchange": "PCX",
+        "price": 62.08,
+        "change_pct": -2.04,
+        "dip30": 4.43,
+        "range52pct": 69.2,
+        "h52": 70.15,
+        "l52": 43.99,
+        "mom5": 5.78,
+        "volume": 10345279,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:14.972389"
+    },
+    {
+      "ticker": "ARKK",
+      "name": "ARK Innovation ETF",
+      "risk": "etf",
+      "score": {
+        "total": 3.6,
+        "tech": 1.0,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 0.195,
+          "range52": 5.4799999999999995,
+          "momentum": 3.5149999999999997
+        }
+      },
+      "price": {
+        "ticker": "ARKK",
+        "name": "ARK Innovation ETF",
+        "exchange": "BTS",
+        "price": 77.2,
+        "change_pct": -1.62,
+        "dip30": 0.39,
+        "range52pct": 45.2,
+        "h52": 94.82,
+        "l52": 62.69,
+        "mom5": 2.97,
+        "volume": 926153,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:15.542245"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 3.6,
+        "tech": 0.9,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 0.175,
+          "range52": 4.45,
+          "momentum": 3.8
+        }
+      },
+      "price": {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "exchange": "NMS",
+        "price": 398.38,
+        "change_pct": 15.4,
+        "dip30": 0.35,
+        "range52pct": 55.5,
+        "h52": 495.0,
+        "l52": 278.0,
+        "mom5": 2.4,
+        "volume": 9754935,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:28:01.545978"
     },
     {
       "ticker": "LLY",
@@ -1246,7 +1378,7 @@
         "detail": {
           "dip": 3.245,
           "range52": 2.0099999999999993,
-          "momentum": 4.3
+          "momentum": 4.0649999999999995
         }
       },
       "price": {
@@ -1259,13 +1391,13 @@
         "range52pct": 79.9,
         "h52": 1475.25,
         "l52": 850.51,
-        "mom5": 1.4,
+        "mom5": 1.87,
         "volume": 905769,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:54.449964"
+      "updated_at": "2026-12-26T01:28:06.343966"
     },
     {
       "ticker": "NFLX",
@@ -1273,13 +1405,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.6,
-        "tech": 0.9,
+        "tech": 1.1,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
-          "dip": -0.65,
+          "dip": -0.0,
           "range52": 8.28,
-          "momentum": 0
+          "momentum": 0.7750000000000004
         }
       },
       "price": {
@@ -1288,17 +1420,17 @@
         "exchange": "NMS",
         "price": 65.59,
         "change_pct": 1.63,
-        "dip30": -1.3,
+        "dip30": -0.0,
         "range52pct": 17.2,
         "h52": 108.95,
         "l52": 56.56,
-        "mom5": 10.05,
+        "mom5": 8.45,
         "volume": 18554143,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:31:04.662474"
+      "updated_at": "2026-12-26T01:28:15.676101"
     },
     {
       "ticker": "COST",
@@ -1312,7 +1444,7 @@
         "detail": {
           "dip": 2.78,
           "range52": 2.65,
-          "momentum": 3.1100000000000003
+          "momentum": 3.425
         }
       },
       "price": {
@@ -1325,13 +1457,13 @@
         "range52pct": 73.5,
         "h52": 1123.67,
         "l52": 852.5,
-        "mom5": 3.78,
+        "mom5": 3.15,
         "volume": 757495,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:32:10.038816"
+      "updated_at": "2026-12-26T01:29:21.402179"
     },
     {
       "ticker": "WMT",
@@ -1345,7 +1477,7 @@
         "detail": {
           "dip": 3.16,
           "range52": 3.1700000000000004,
-          "momentum": 2.79
+          "momentum": 3.09
         }
       },
       "price": {
@@ -1358,13 +1490,13 @@
         "range52pct": 68.3,
         "h52": 135.16,
         "l52": 102.15,
-        "mom5": 4.42,
+        "mom5": 3.82,
         "volume": 14563347,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:32:14.643330"
+      "updated_at": "2026-12-26T01:29:26.106437"
     },
     {
       "ticker": "KO",
@@ -1378,7 +1510,7 @@
         "detail": {
           "dip": 2.72,
           "range52": 1.95,
-          "momentum": 4.5
+          "momentum": 4.3100000000000005
         }
       },
       "price": {
@@ -1391,13 +1523,13 @@
         "range52pct": 80.5,
         "h52": 100.56,
         "l52": 67.27,
-        "mom5": 1.0,
+        "mom5": 1.38,
         "volume": 7077123,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:32:28.512641"
+      "updated_at": "2026-12-26T01:29:40.770465"
     },
     {
       "ticker": "VOO",
@@ -1405,13 +1537,13 @@
       "risk": "etf",
       "score": {
         "total": 3.5,
-        "tech": 0.6,
+        "tech": 0.8,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.1,
           "range52": 2.7,
-          "momentum": 1.81
+          "momentum": 3.505
         }
       },
       "price": {
@@ -1424,46 +1556,13 @@
         "range52pct": 73.0,
         "h52": 718.47,
         "l52": 578.46,
-        "mom5": 6.38,
+        "mom5": 2.99,
         "volume": 4309509,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:29:58.082285"
-    },
-    {
-      "ticker": "QQQ",
-      "name": "Invesco QQQ Trust",
-      "risk": "etf",
-      "score": {
-        "total": 3.5,
-        "tech": 0.7,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 0.535,
-          "range52": 3.96,
-          "momentum": 1.7200000000000002
-        }
-      },
-      "price": {
-        "ticker": "QQQ",
-        "name": "Invesco QQQ Trust",
-        "exchange": "NGM",
-        "price": 680.84,
-        "change_pct": -1.38,
-        "dip30": 1.07,
-        "range52pct": 60.4,
-        "h52": 762.86,
-        "l52": 555.6,
-        "mom5": 6.56,
-        "volume": 18437086,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:29:58.650351"
+      "updated_at": "2026-12-26T01:27:08.158092"
     },
     {
       "ticker": "VTI",
@@ -1471,13 +1570,13 @@
       "risk": "etf",
       "score": {
         "total": 3.5,
-        "tech": 0.6,
+        "tech": 0.8,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.06,
           "range52": 2.7299999999999995,
-          "momentum": 1.96
+          "momentum": 3.59
         }
       },
       "price": {
@@ -1490,13 +1589,13 @@
         "range52pct": 72.7,
         "h52": 385.12,
         "l52": 310.4,
-        "mom5": 6.08,
+        "mom5": 2.82,
         "volume": 4003667,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:29:59.224426"
+      "updated_at": "2026-12-26T01:27:09.290849"
     },
     {
       "ticker": "SPY",
@@ -1504,13 +1603,13 @@
       "risk": "etf",
       "score": {
         "total": 3.5,
-        "tech": 0.6,
+        "tech": 0.8,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.115,
           "range52": 2.72,
-          "momentum": 1.835
+          "momentum": 3.535
         }
       },
       "price": {
@@ -1523,13 +1622,13 @@
         "range52pct": 72.8,
         "h52": 781.62,
         "l52": 629.28,
-        "mom5": 6.33,
+        "mom5": 2.93,
         "volume": 27997541,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:29:59.813939"
+      "updated_at": "2026-12-26T01:27:09.873423"
     },
     {
       "ticker": "IVV",
@@ -1537,13 +1636,13 @@
       "risk": "etf",
       "score": {
         "total": 3.5,
-        "tech": 0.6,
+        "tech": 0.8,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.175,
           "range52": 2.7599999999999993,
-          "momentum": 1.67
+          "momentum": 3.3600000000000003
         }
       },
       "price": {
@@ -1556,13 +1655,13 @@
         "range52pct": 72.4,
         "h52": 785.03,
         "l52": 632.14,
-        "mom5": 6.66,
+        "mom5": 3.28,
         "volume": 2847737,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:00.398310"
+      "updated_at": "2026-12-26T01:27:10.447149"
     },
     {
       "ticker": "SCHD",
@@ -1576,7 +1675,7 @@
         "detail": {
           "dip": 1.8,
           "range52": 1.7099999999999995,
-          "momentum": 2.515
+          "momentum": 3.325
         }
       },
       "price": {
@@ -1589,13 +1688,13 @@
         "range52pct": 82.9,
         "h52": 36.38,
         "l52": 27.28,
-        "mom5": 4.97,
+        "mom5": 3.35,
         "volume": 15192275,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:00.976253"
+      "updated_at": "2026-12-26T01:27:11.007012"
     },
     {
       "ticker": "VIG",
@@ -1609,7 +1708,7 @@
         "detail": {
           "dip": 1.325,
           "range52": 1.9700000000000002,
-          "momentum": 2.69
+          "momentum": 3.6950000000000003
         }
       },
       "price": {
@@ -1622,79 +1721,46 @@
         "range52pct": 80.3,
         "h52": 253.75,
         "l52": 210.01,
-        "mom5": 4.62,
+        "mom5": 2.61,
         "volume": 705048,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:01.556651"
+      "updated_at": "2026-12-26T01:27:11.571799"
     },
     {
-      "ticker": "XLE",
-      "name": "State Street Energy Select Sector SPDR ETF",
+      "ticker": "VNQ",
+      "name": "Vanguard Real Estate Index Fund ETF Shares",
       "risk": "etf",
       "score": {
         "total": 3.5,
-        "tech": 0.8,
+        "tech": 0.6,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
-          "dip": 2.215,
-          "range52": 3.0799999999999996,
-          "momentum": 0.7249999999999996
+          "dip": 0.0,
+          "range52": 2.5099999999999993,
+          "momentum": 3.8899999999999997
         }
       },
       "price": {
-        "ticker": "XLE",
-        "name": "State Street Energy Select Sector SPDR ETF",
+        "ticker": "VNQ",
+        "name": "Vanguard Real Estate Index Fund ETF Shares",
         "exchange": "PCX",
-        "price": 62.08,
-        "change_pct": -2.04,
-        "dip30": 4.43,
-        "range52pct": 69.2,
-        "h52": 70.15,
-        "l52": 43.99,
-        "mom5": 8.55,
-        "volume": 10345279,
+        "price": 98.04,
+        "change_pct": 1.05,
+        "dip30": 0.0,
+        "range52pct": 74.9,
+        "h52": 101.8,
+        "l52": 86.84,
+        "mom5": 2.22,
+        "volume": 1120131,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:05.002980"
-    },
-    {
-      "ticker": "ARKK",
-      "name": "ARK Innovation ETF",
-      "risk": "etf",
-      "score": {
-        "total": 3.5,
-        "tech": 0.7,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 0.195,
-          "range52": 5.4799999999999995,
-          "momentum": 0.665
-        }
-      },
-      "price": {
-        "ticker": "ARKK",
-        "name": "ARK Innovation ETF",
-        "exchange": "BTS",
-        "price": 77.2,
-        "change_pct": -1.62,
-        "dip30": 0.39,
-        "range52pct": 45.2,
-        "h52": 94.82,
-        "l52": 62.69,
-        "mom5": 8.67,
-        "volume": 926153,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:05.572136"
+      "updated_at": "2026-12-26T01:27:17.852850"
     },
     {
       "ticker": "AAPL",
@@ -1708,7 +1774,7 @@
         "detail": {
           "dip": 1.795,
           "range52": 1.2900000000000005,
-          "momentum": 2.075
+          "momentum": 2.425
         }
       },
       "price": {
@@ -1721,126 +1787,27 @@
         "range52pct": 87.1,
         "h52": 360.83,
         "l52": 243.42,
-        "mom5": 5.85,
+        "mom5": 5.15,
         "volume": 12929927,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:30:13.069811"
-    },
-    {
-      "ticker": "VNQ",
-      "name": "Vanguard Real Estate Index Fund ETF Shares",
-      "risk": "etf",
-      "score": {
-        "total": 3.4,
-        "tech": 0.5,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": -0.575,
-          "range52": 2.5099999999999993,
-          "momentum": 3.315
-        }
-      },
-      "price": {
-        "ticker": "VNQ",
-        "name": "Vanguard Real Estate Index Fund ETF Shares",
-        "exchange": "PCX",
-        "price": 98.04,
-        "change_pct": 1.05,
-        "dip30": -1.15,
-        "range52pct": 74.9,
-        "h52": 101.8,
-        "l52": 86.84,
-        "mom5": 3.37,
-        "volume": 1120131,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:07.873475"
-    },
-    {
-      "ticker": "BRK-B",
-      "name": "Berkshire Hathaway Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 3.4,
-        "tech": 0.3,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 0.43,
-          "range52": 0.6799999999999997,
-          "momentum": 2.34
-        }
-      },
-      "price": {
-        "ticker": "BRK-B",
-        "name": "Berkshire Hathaway Inc.",
-        "exchange": "NYQ",
-        "price": 587.84,
-        "change_pct": -0.07,
-        "dip30": 0.86,
-        "range52pct": 93.2,
-        "h52": 596.92,
-        "l52": 464.01,
-        "mom5": 5.32,
-        "volume": 1251978,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:45.193265"
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 3.4,
-        "tech": 0.6,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 0.175,
-          "range52": 4.45,
-          "momentum": 0
-        }
-      },
-      "price": {
-        "ticker": "AVGO",
-        "name": "Broadcom Inc.",
-        "exchange": "NMS",
-        "price": 398.38,
-        "change_pct": 15.4,
-        "dip30": 0.35,
-        "range52pct": 55.5,
-        "h52": 495.0,
-        "l52": 278.0,
-        "mom5": 10.45,
-        "volume": 9754935,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:49.798325"
+      "updated_at": "2026-12-26T01:27:23.639066"
     },
     {
       "ticker": "SNOW",
       "name": "Snowflake Inc.",
       "risk": "speculative",
       "score": {
-        "total": 3.4,
+        "total": 3.5,
         "tech": 0.6,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 0.21,
           "range52": 3.2299999999999995,
-          "momentum": 1.8650000000000002
+          "momentum": 2.65
         }
       },
       "price": {
@@ -1853,13 +1820,112 @@
         "range52pct": 67.7,
         "h52": 384.56,
         "l52": 118.3,
-        "mom5": 6.27,
+        "mom5": 4.7,
         "volume": 1353066,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:31:27.647014"
+      "updated_at": "2026-12-26T01:28:39.135134"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 3.4,
+        "tech": 0.3,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": -0.0,
+          "range52": 1.4200000000000004,
+          "momentum": 2.15
+        }
+      },
+      "price": {
+        "ticker": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "exchange": "NMS",
+        "price": 274.21,
+        "change_pct": 3.02,
+        "dip30": -0.0,
+        "range52pct": 85.8,
+        "h52": 287.2,
+        "l52": 196.0,
+        "mom5": 5.7,
+        "volume": 13949829,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:37.953900"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 3.4,
+        "tech": 0.4,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 0.0,
+          "range52": 1.65,
+          "momentum": 2.65
+        }
+      },
+      "price": {
+        "ticker": "META",
+        "name": "Meta Platforms, Inc.",
+        "exchange": "NMS",
+        "price": 736.89,
+        "change_pct": 17.2,
+        "dip30": 0.0,
+        "range52pct": 83.5,
+        "h52": 779.82,
+        "l52": 520.26,
+        "mom5": 4.7,
+        "volume": 5385109,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:47.324210"
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 3.4,
+        "tech": 0.4,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 0.43,
+          "range52": 0.6799999999999997,
+          "momentum": 3.125
+        }
+      },
+      "price": {
+        "ticker": "BRK-B",
+        "name": "Berkshire Hathaway Inc.",
+        "exchange": "NYQ",
+        "price": 587.84,
+        "change_pct": -0.07,
+        "dip30": 0.86,
+        "range52pct": 93.2,
+        "h52": 596.92,
+        "l52": 464.01,
+        "mom5": 3.75,
+        "volume": 1251978,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2026-12-26T01:27:56.761586"
     },
     {
       "ticker": "PG",
@@ -1873,7 +1939,7 @@
         "detail": {
           "dip": 0.165,
           "range52": 0.4299999999999997,
-          "momentum": 3.925
+          "momentum": 3.665
         }
       },
       "price": {
@@ -1886,79 +1952,13 @@
         "range52pct": 95.7,
         "h52": 178.24,
         "l52": 137.62,
-        "mom5": 2.15,
+        "mom5": 2.67,
         "volume": 2154456,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:32:19.277298"
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 3.3,
-        "tech": 0.2,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": -0.18,
-          "range52": 1.4200000000000004,
-          "momentum": 0.21999999999999975
-        }
-      },
-      "price": {
-        "ticker": "AMZN",
-        "name": "Amazon.com, Inc.",
-        "exchange": "NMS",
-        "price": 274.21,
-        "change_pct": 3.02,
-        "dip30": -0.36,
-        "range52pct": 85.8,
-        "h52": 287.2,
-        "l52": 196.0,
-        "mom5": 9.56,
-        "volume": 13949829,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:26.846999"
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms, Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 3.3,
-        "tech": 0.2,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": -0.33,
-          "range52": 1.65,
-          "momentum": 0.6500000000000004
-        }
-      },
-      "price": {
-        "ticker": "META",
-        "name": "Meta Platforms, Inc.",
-        "exchange": "NMS",
-        "price": 736.89,
-        "change_pct": 17.2,
-        "dip30": -0.66,
-        "range52pct": 83.5,
-        "h52": 779.82,
-        "l52": 520.26,
-        "mom5": 8.7,
-        "volume": 5385109,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2026-12-25T01:30:36.028277"
+      "updated_at": "2026-12-26T01:29:30.822199"
     },
     {
       "ticker": "PLTR",
@@ -1966,13 +1966,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.3,
-        "tech": 0.0,
+        "tech": 0.2,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
-          "dip": -0.08,
+          "dip": 0.0,
           "range52": 0.45,
-          "momentum": 0
+          "momentum": 1.5699999999999998
         }
       },
       "price": {
@@ -1981,17 +1981,17 @@
         "exchange": "NMS",
         "price": 208.16,
         "change_pct": 20.74,
-        "dip30": -0.16,
+        "dip30": 0.0,
         "range52pct": 95.5,
         "h52": 212.94,
         "l52": 106.37,
-        "mom5": 13.77,
+        "mom5": 6.86,
         "volume": 7639912,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:31:32.224698"
+      "updated_at": "2026-12-26T01:28:43.800108"
     },
     {
       "ticker": "V",
@@ -1999,13 +1999,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.3,
-        "tech": 0.0,
+        "tech": 0.2,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
-          "dip": -0.755,
-          "range52": 0,
-          "momentum": 1.605
+          "dip": 0.0,
+          "range52": 0.009999999999999431,
+          "momentum": 2.195
         }
       },
       "price": {
@@ -2014,17 +2014,17 @@
         "exchange": "NYQ",
         "price": 447.41,
         "change_pct": 5.14,
-        "dip30": -1.51,
-        "range52pct": 100.0,
-        "h52": 447.45,
+        "dip30": 0.0,
+        "range52pct": 99.9,
+        "h52": 447.54,
         "l52": 293.89,
-        "mom5": 6.79,
+        "mom5": 5.61,
         "volume": 1999941,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:31:51.146001"
+      "updated_at": "2026-12-26T01:29:02.589522"
     },
     {
       "ticker": "MA",
@@ -2032,13 +2032,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.3,
-        "tech": 0.0,
+        "tech": 0.2,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
-          "dip": -0.595,
+          "dip": -0.0,
           "range52": 0,
-          "momentum": 1.665
+          "momentum": 1.9249999999999998
         }
       },
       "price": {
@@ -2047,17 +2047,17 @@
         "exchange": "NYQ",
         "price": 685.49,
         "change_pct": 3.75,
-        "dip30": -1.19,
+        "dip30": -0.0,
         "range52pct": 100.0,
         "h52": 685.49,
         "l52": 464.52,
-        "mom5": 6.67,
+        "mom5": 6.15,
         "volume": 970254,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2026-12-25T01:31:55.748387"
+      "updated_at": "2026-12-26T01:29:07.290386"
     }
   ]
 }
