@@ -1,8 +1,41 @@
 {
-  "generated_at": "2027-01-01T02:00:50.550173",
-  "market_date": "2027-01-01",
+  "generated_at": "2027-01-02T02:08:05.274190",
+  "market_date": "2027-01-02",
   "total_scanned": 49,
   "top5": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "risk": "speculative",
+      "score": {
+        "total": 4.3,
+        "tech": 3.0,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 9.15,
+          "range52": 8.67,
+          "momentum": 7.115
+        }
+      },
+      "price": {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "exchange": "NMS",
+        "price": 134.85,
+        "change_pct": -13.26,
+        "dip30": 18.3,
+        "range52pct": 13.3,
+        "h52": 243.37,
+        "l52": 118.25,
+        "mom5": -4.23,
+        "volume": 139787428,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2027-01-02T02:05:47.656357"
+    },
     {
       "ticker": "CRM",
       "name": "Salesforce, Inc.",
@@ -15,7 +48,7 @@
         "detail": {
           "dip": 10,
           "range52": 9.49,
-          "momentum": 5.7
+          "momentum": 5.415
         }
       },
       "price": {
@@ -28,13 +61,13 @@
         "range52pct": 5.1,
         "h52": 268.27,
         "l52": 146.32,
-        "mom5": -1.4,
+        "mom5": -0.83,
         "volume": 5576702,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:13.966753"
+      "updated_at": "2027-01-02T02:06:34.476365"
     },
     {
       "ticker": "IBIT",
@@ -48,7 +81,7 @@
         "detail": {
           "dip": 10,
           "range52": 8.78,
-          "momentum": 2.61
+          "momentum": 2.77
         }
       },
       "price": {
@@ -61,46 +94,13 @@
         "range52pct": 12.2,
         "h52": 55.6,
         "l52": 24.02,
-        "mom5": 4.78,
+        "mom5": 4.46,
         "volume": 59510718,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:10.710023"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "risk": "speculative",
-      "score": {
-        "total": 4.2,
-        "tech": 2.8,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 9.15,
-          "range52": 8.67,
-          "momentum": 5.03
-        }
-      },
-      "price": {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corporation",
-        "exchange": "NMS",
-        "price": 134.85,
-        "change_pct": -13.26,
-        "dip30": 18.3,
-        "range52pct": 13.3,
-        "h52": 243.37,
-        "l52": 118.25,
-        "mom5": -0.06,
-        "volume": 139787428,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2027-01-01T01:58:27.604327"
+      "updated_at": "2027-01-02T02:05:31.294235"
     },
     {
       "ticker": "ADBE",
@@ -114,7 +114,7 @@
         "detail": {
           "dip": 6.94,
           "range52": 9.25,
-          "momentum": 5.895
+          "momentum": 5.695
         }
       },
       "price": {
@@ -127,13 +127,13 @@
         "range52pct": 7.5,
         "h52": 351.12,
         "l52": 190.12,
-        "mom5": -1.79,
+        "mom5": -1.39,
         "volume": 3459104,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:25.976617"
+      "updated_at": "2027-01-02T02:06:43.742350"
     },
     {
       "ticker": "ARM",
@@ -147,7 +147,7 @@
         "detail": {
           "dip": 6.5,
           "range52": 7.970000000000001,
-          "momentum": 9.16
+          "momentum": 9.275
         }
       },
       "price": {
@@ -160,13 +160,13 @@
         "range52pct": 20.3,
         "h52": 452.7,
         "l52": 100.02,
-        "mom5": -8.32,
+        "mom5": -8.55,
         "volume": 2719916,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:46.584011"
+      "updated_at": "2027-01-02T02:07:02.934696"
     }
   ],
   "by_risk": {
@@ -183,7 +183,7 @@
           "detail": {
             "dip": 10,
             "range52": 8.78,
-            "momentum": 2.61
+            "momentum": 2.77
           }
         },
         "price": {
@@ -196,13 +196,46 @@
           "range52pct": 12.2,
           "h52": 55.6,
           "l52": 24.02,
-          "mom5": 4.78,
+          "mom5": 4.46,
           "volume": 59510718,
           "market_cap": 0
         },
         "fundamentals": {},
         "narrative": null,
-        "updated_at": "2027-01-01T01:58:10.710023"
+        "updated_at": "2027-01-02T02:05:31.294235"
+      },
+      {
+        "ticker": "SLV",
+        "name": "iShares Silver Trust",
+        "risk": "etf",
+        "score": {
+          "total": 4.1,
+          "tech": 2.3,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 5.27,
+            "range52": 9.53,
+            "momentum": 4.775
+          }
+        },
+        "price": {
+          "ticker": "SLV",
+          "name": "iShares Silver Trust",
+          "exchange": "PCX",
+          "price": 38.03,
+          "change_pct": -10.81,
+          "dip30": 10.54,
+          "range52pct": 4.7,
+          "h52": 109.83,
+          "l52": 34.48,
+          "mom5": 0.45,
+          "volume": 24373514,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2027-01-02T02:05:27.400652"
       },
       {
         "ticker": "GLD",
@@ -216,7 +249,7 @@
           "detail": {
             "dip": 3.66,
             "range52": 9.34,
-            "momentum": 5.425
+            "momentum": 5.67
           }
         },
         "price": {
@@ -229,46 +262,13 @@
           "range52pct": 6.6,
           "h52": 509.7,
           "l52": 313.96,
-          "mom5": -0.85,
+          "mom5": -1.34,
           "volume": 6111745,
           "market_cap": 0
         },
         "fundamentals": {},
         "narrative": null,
-        "updated_at": "2027-01-01T01:58:06.222134"
-      },
-      {
-        "ticker": "SLV",
-        "name": "iShares Silver Trust",
-        "risk": "etf",
-        "score": {
-          "total": 4.0,
-          "tech": 2.3,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 5.27,
-            "range52": 9.53,
-            "momentum": 4.1850000000000005
-          }
-        },
-        "price": {
-          "ticker": "SLV",
-          "name": "iShares Silver Trust",
-          "exchange": "PCX",
-          "price": 38.03,
-          "change_pct": -10.81,
-          "dip30": 10.54,
-          "range52pct": 4.7,
-          "h52": 109.83,
-          "l52": 34.48,
-          "mom5": 1.63,
-          "volume": 24373514,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2027-01-01T01:58:06.837592"
+        "updated_at": "2027-01-02T02:05:26.763020"
       },
       {
         "ticker": "SOXX",
@@ -282,7 +282,7 @@
           "detail": {
             "dip": 4.405,
             "range52": 7.140000000000001,
-            "momentum": 6.755
+            "momentum": 7.605
           }
         },
         "price": {
@@ -295,13 +295,13 @@
           "range52pct": 28.6,
           "h52": 218.65,
           "l52": 102.42,
-          "mom5": -3.51,
+          "mom5": -5.21,
           "volume": 19026084,
           "market_cap": 0
         },
         "fundamentals": {},
         "narrative": null,
-        "updated_at": "2027-01-01T01:58:07.520601"
+        "updated_at": "2027-01-02T02:05:28.048356"
       },
       {
         "ticker": "VWO",
@@ -315,7 +315,7 @@
           "detail": {
             "dip": 3.05,
             "range52": 8.58,
-            "momentum": 5.265
+            "momentum": 5.275
           }
         },
         "price": {
@@ -328,64 +328,31 @@
           "range52pct": 14.2,
           "h52": 61.54,
           "l52": 50.5,
-          "mom5": -0.53,
+          "mom5": -0.55,
           "volume": 14305005,
           "market_cap": 0
         },
         "fundamentals": {},
         "narrative": null,
-        "updated_at": "2027-01-01T01:58:13.235551"
+        "updated_at": "2027-01-02T02:05:33.905654"
       }
     ],
     "mega": [],
     "large": [],
     "speculative": [
       {
-        "ticker": "CRM",
-        "name": "Salesforce, Inc.",
-        "risk": "speculative",
-        "score": {
-          "total": 4.3,
-          "tech": 3.1,
-          "fund": 5.0,
-          "analyst": 5.0,
-          "detail": {
-            "dip": 10,
-            "range52": 9.49,
-            "momentum": 5.7
-          }
-        },
-        "price": {
-          "ticker": "CRM",
-          "name": "Salesforce, Inc.",
-          "exchange": "NYQ",
-          "price": 152.53,
-          "change_pct": -21.59,
-          "dip30": 23.05,
-          "range52pct": 5.1,
-          "h52": 268.27,
-          "l52": 146.32,
-          "mom5": -1.4,
-          "volume": 5576702,
-          "market_cap": 0
-        },
-        "fundamentals": {},
-        "narrative": null,
-        "updated_at": "2027-01-01T01:59:13.966753"
-      },
-      {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
         "risk": "speculative",
         "score": {
-          "total": 4.2,
-          "tech": 2.8,
+          "total": 4.3,
+          "tech": 3.0,
           "fund": 5.0,
           "analyst": 5.0,
           "detail": {
             "dip": 9.15,
             "range52": 8.67,
-            "momentum": 5.03
+            "momentum": 7.115
           }
         },
         "price": {
@@ -398,13 +365,46 @@
           "range52pct": 13.3,
           "h52": 243.37,
           "l52": 118.25,
-          "mom5": -0.06,
+          "mom5": -4.23,
           "volume": 139787428,
           "market_cap": 0
         },
         "fundamentals": {},
         "narrative": null,
-        "updated_at": "2027-01-01T01:58:27.604327"
+        "updated_at": "2027-01-02T02:05:47.656357"
+      },
+      {
+        "ticker": "CRM",
+        "name": "Salesforce, Inc.",
+        "risk": "speculative",
+        "score": {
+          "total": 4.3,
+          "tech": 3.1,
+          "fund": 5.0,
+          "analyst": 5.0,
+          "detail": {
+            "dip": 10,
+            "range52": 9.49,
+            "momentum": 5.415
+          }
+        },
+        "price": {
+          "ticker": "CRM",
+          "name": "Salesforce, Inc.",
+          "exchange": "NYQ",
+          "price": 152.53,
+          "change_pct": -21.59,
+          "dip30": 23.05,
+          "range52pct": 5.1,
+          "h52": 268.27,
+          "l52": 146.32,
+          "mom5": -0.83,
+          "volume": 5576702,
+          "market_cap": 0
+        },
+        "fundamentals": {},
+        "narrative": null,
+        "updated_at": "2027-01-02T02:06:34.476365"
       },
       {
         "ticker": "ADBE",
@@ -418,7 +418,7 @@
           "detail": {
             "dip": 6.94,
             "range52": 9.25,
-            "momentum": 5.895
+            "momentum": 5.695
           }
         },
         "price": {
@@ -431,17 +431,50 @@
           "range52pct": 7.5,
           "h52": 351.12,
           "l52": 190.12,
-          "mom5": -1.79,
+          "mom5": -1.39,
           "volume": 3459104,
           "market_cap": 0
         },
         "fundamentals": {},
         "narrative": null,
-        "updated_at": "2027-01-01T01:59:25.976617"
+        "updated_at": "2027-01-02T02:06:43.742350"
       }
     ]
   },
   "all_results": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "risk": "speculative",
+      "score": {
+        "total": 4.3,
+        "tech": 3.0,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 9.15,
+          "range52": 8.67,
+          "momentum": 7.115
+        }
+      },
+      "price": {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "exchange": "NMS",
+        "price": 134.85,
+        "change_pct": -13.26,
+        "dip30": 18.3,
+        "range52pct": 13.3,
+        "h52": 243.37,
+        "l52": 118.25,
+        "mom5": -4.23,
+        "volume": 139787428,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2027-01-02T02:05:47.656357"
+    },
     {
       "ticker": "CRM",
       "name": "Salesforce, Inc.",
@@ -454,7 +487,7 @@
         "detail": {
           "dip": 10,
           "range52": 9.49,
-          "momentum": 5.7
+          "momentum": 5.415
         }
       },
       "price": {
@@ -467,13 +500,13 @@
         "range52pct": 5.1,
         "h52": 268.27,
         "l52": 146.32,
-        "mom5": -1.4,
+        "mom5": -0.83,
         "volume": 5576702,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:13.966753"
+      "updated_at": "2027-01-02T02:06:34.476365"
     },
     {
       "ticker": "IBIT",
@@ -487,7 +520,7 @@
         "detail": {
           "dip": 10,
           "range52": 8.78,
-          "momentum": 2.61
+          "momentum": 2.77
         }
       },
       "price": {
@@ -500,46 +533,13 @@
         "range52pct": 12.2,
         "h52": 55.6,
         "l52": 24.02,
-        "mom5": 4.78,
+        "mom5": 4.46,
         "volume": 59510718,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:10.710023"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "risk": "speculative",
-      "score": {
-        "total": 4.2,
-        "tech": 2.8,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 9.15,
-          "range52": 8.67,
-          "momentum": 5.03
-        }
-      },
-      "price": {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corporation",
-        "exchange": "NMS",
-        "price": 134.85,
-        "change_pct": -13.26,
-        "dip30": 18.3,
-        "range52pct": 13.3,
-        "h52": 243.37,
-        "l52": 118.25,
-        "mom5": -0.06,
-        "volume": 139787428,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2027-01-01T01:58:27.604327"
+      "updated_at": "2027-01-02T02:05:31.294235"
     },
     {
       "ticker": "ADBE",
@@ -553,7 +553,7 @@
         "detail": {
           "dip": 6.94,
           "range52": 9.25,
-          "momentum": 5.895
+          "momentum": 5.695
         }
       },
       "price": {
@@ -566,13 +566,13 @@
         "range52pct": 7.5,
         "h52": 351.12,
         "l52": 190.12,
-        "mom5": -1.79,
+        "mom5": -1.39,
         "volume": 3459104,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:25.976617"
+      "updated_at": "2027-01-02T02:06:43.742350"
     },
     {
       "ticker": "ARM",
@@ -586,7 +586,7 @@
         "detail": {
           "dip": 6.5,
           "range52": 7.970000000000001,
-          "momentum": 9.16
+          "momentum": 9.275
         }
       },
       "price": {
@@ -599,13 +599,46 @@
         "range52pct": 20.3,
         "h52": 452.7,
         "l52": 100.02,
-        "mom5": -8.32,
+        "mom5": -8.55,
         "volume": 2719916,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:46.584011"
+      "updated_at": "2027-01-02T02:07:02.934696"
+    },
+    {
+      "ticker": "SLV",
+      "name": "iShares Silver Trust",
+      "risk": "etf",
+      "score": {
+        "total": 4.1,
+        "tech": 2.3,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 5.27,
+          "range52": 9.53,
+          "momentum": 4.775
+        }
+      },
+      "price": {
+        "ticker": "SLV",
+        "name": "iShares Silver Trust",
+        "exchange": "PCX",
+        "price": 38.03,
+        "change_pct": -10.81,
+        "dip30": 10.54,
+        "range52pct": 4.7,
+        "h52": 109.83,
+        "l52": 34.48,
+        "mom5": 0.45,
+        "volume": 24373514,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2027-01-02T02:05:27.400652"
     },
     {
       "ticker": "ORCL",
@@ -619,7 +652,7 @@
         "detail": {
           "dip": 4.11,
           "range52": 8.809999999999999,
-          "momentum": 7.975
+          "momentum": 7.875
         }
       },
       "price": {
@@ -632,13 +665,46 @@
         "range52pct": 11.9,
         "h52": 250.25,
         "l52": 92.27,
-        "mom5": -5.95,
+        "mom5": -5.75,
         "volume": 19413317,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:21.361542"
+      "updated_at": "2027-01-02T02:06:39.199015"
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "risk": "speculative",
+      "score": {
+        "total": 4.1,
+        "tech": 2.3,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 5.185,
+          "range52": 8.440000000000001,
+          "momentum": 6.54
+        }
+      },
+      "price": {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing Company Limited",
+        "exchange": "NYQ",
+        "price": 339.09,
+        "change_pct": -5.73,
+        "dip30": 10.37,
+        "range52pct": 15.6,
+        "h52": 487.47,
+        "l52": 311.7,
+        "mom5": -3.08,
+        "volume": 7391703,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2027-01-02T02:07:07.565810"
     },
     {
       "ticker": "GLD",
@@ -652,7 +718,7 @@
         "detail": {
           "dip": 3.66,
           "range52": 9.34,
-          "momentum": 5.425
+          "momentum": 5.67
         }
       },
       "price": {
@@ -665,46 +731,13 @@
         "range52pct": 6.6,
         "h52": 509.7,
         "l52": 313.96,
-        "mom5": -0.85,
+        "mom5": -1.34,
         "volume": 6111745,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:06.222134"
-    },
-    {
-      "ticker": "SLV",
-      "name": "iShares Silver Trust",
-      "risk": "etf",
-      "score": {
-        "total": 4.0,
-        "tech": 2.3,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 5.27,
-          "range52": 9.53,
-          "momentum": 4.1850000000000005
-        }
-      },
-      "price": {
-        "ticker": "SLV",
-        "name": "iShares Silver Trust",
-        "exchange": "PCX",
-        "price": 38.03,
-        "change_pct": -10.81,
-        "dip30": 10.54,
-        "range52pct": 4.7,
-        "h52": 109.83,
-        "l52": 34.48,
-        "mom5": 1.63,
-        "volume": 24373514,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2027-01-01T01:58:06.837592"
+      "updated_at": "2027-01-02T02:05:26.763020"
     },
     {
       "ticker": "SOXX",
@@ -718,7 +751,7 @@
         "detail": {
           "dip": 4.405,
           "range52": 7.140000000000001,
-          "momentum": 6.755
+          "momentum": 7.605
         }
       },
       "price": {
@@ -731,13 +764,13 @@
         "range52pct": 28.6,
         "h52": 218.65,
         "l52": 102.42,
-        "mom5": -3.51,
+        "mom5": -5.21,
         "volume": 19026084,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:07.520601"
+      "updated_at": "2027-01-02T02:05:28.048356"
     },
     {
       "ticker": "GOOGL",
@@ -751,7 +784,7 @@
         "detail": {
           "dip": 3.12,
           "range52": 8.51,
-          "momentum": 6.495
+          "momentum": 6.41
         }
       },
       "price": {
@@ -764,13 +797,13 @@
         "range52pct": 14.9,
         "h52": 408.61,
         "l52": 259.0,
-        "mom5": -2.99,
+        "mom5": -2.82,
         "volume": 20620335,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:36.833250"
+      "updated_at": "2027-01-02T02:05:56.775665"
     },
     {
       "ticker": "NOW",
@@ -778,13 +811,13 @@
       "risk": "speculative",
       "score": {
         "total": 4.0,
-        "tech": 2.3,
+        "tech": 2.2,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 6.02,
           "range52": 9.129999999999999,
-          "momentum": 3.27
+          "momentum": 2.725
         }
       },
       "price": {
@@ -797,46 +830,13 @@
         "range52pct": 8.7,
         "h52": 159.5,
         "l52": 74.24,
-        "mom5": 3.46,
+        "mom5": 4.55,
         "volume": 16361714,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:32.696818"
-    },
-    {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "risk": "speculative",
-      "score": {
-        "total": 4.0,
-        "tech": 2.3,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 5.185,
-          "range52": 8.440000000000001,
-          "momentum": 6.15
-        }
-      },
-      "price": {
-        "ticker": "TSM",
-        "name": "Taiwan Semiconductor Manufacturing Company Limited",
-        "exchange": "NYQ",
-        "price": 339.09,
-        "change_pct": -5.73,
-        "dip30": 10.37,
-        "range52pct": 15.6,
-        "h52": 487.47,
-        "l52": 311.7,
-        "mom5": -2.3,
-        "volume": 7391703,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2027-01-01T01:59:51.202155"
+      "updated_at": "2027-01-02T02:06:48.374465"
     },
     {
       "ticker": "HD",
@@ -850,7 +850,7 @@
         "detail": {
           "dip": 5.84,
           "range52": 6.459999999999999,
-          "momentum": 6.6
+          "momentum": 6.745
         }
       },
       "price": {
@@ -863,13 +863,13 @@
         "range52pct": 35.4,
         "h52": 397.63,
         "l52": 277.15,
-        "mom5": -3.2,
+        "mom5": -3.49,
         "volume": 3245801,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:14.898117"
+      "updated_at": "2027-01-02T02:07:30.592383"
     },
     {
       "ticker": "VWO",
@@ -883,7 +883,7 @@
         "detail": {
           "dip": 3.05,
           "range52": 8.58,
-          "momentum": 5.265
+          "momentum": 5.275
         }
       },
       "price": {
@@ -896,13 +896,13 @@
         "range52pct": 14.2,
         "h52": 61.54,
         "l52": 50.5,
-        "mom5": -0.53,
+        "mom5": -0.55,
         "volume": 14305005,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:13.235551"
+      "updated_at": "2027-01-02T02:05:33.905654"
     },
     {
       "ticker": "MSFT",
@@ -910,13 +910,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.9,
-        "tech": 1.7,
+        "tech": 1.8,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 5.015,
           "range52": 4.85,
-          "momentum": 5.175
+          "momentum": 5.315
         }
       },
       "price": {
@@ -929,13 +929,13 @@
         "range52pct": 51.5,
         "h52": 559.15,
         "l52": 349.2,
-        "mom5": -0.35,
+        "mom5": -0.63,
         "volume": 14545148,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:23.004820"
+      "updated_at": "2027-01-02T02:05:43.070575"
     },
     {
       "ticker": "AMD",
@@ -943,13 +943,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.9,
-        "tech": 1.9,
+        "tech": 2.0,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 6.015,
           "range52": 4.09,
-          "momentum": 5.975
+          "momentum": 7.18
         }
       },
       "price": {
@@ -962,13 +962,13 @@
         "range52pct": 59.1,
         "h52": 658.52,
         "l52": 188.22,
-        "mom5": -1.95,
+        "mom5": -4.36,
         "volume": 15737914,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:04.617442"
+      "updated_at": "2027-01-02T02:06:25.343960"
     },
     {
       "ticker": "NFLX",
@@ -976,13 +976,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.9,
-        "tech": 1.9,
+        "tech": 2.0,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 2.48,
           "range52": 8.9,
-          "momentum": 5.68
+          "momentum": 6.86
         }
       },
       "price": {
@@ -995,13 +995,13 @@
         "range52pct": 11.0,
         "h52": 108.95,
         "l52": 56.56,
-        "mom5": -1.36,
+        "mom5": -3.72,
         "volume": 27133269,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:09.307591"
+      "updated_at": "2027-01-02T02:06:29.898107"
     },
     {
       "ticker": "JPM",
@@ -1015,7 +1015,7 @@
         "detail": {
           "dip": 3.045,
           "range52": 7.0,
-          "momentum": 5.36
+          "momentum": 5.6
         }
       },
       "price": {
@@ -1028,13 +1028,13 @@
         "range52pct": 30.0,
         "h52": 366.5,
         "l52": 279.1,
-        "mom5": -0.72,
+        "mom5": -1.2,
         "volume": 5128966,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:56.134842"
+      "updated_at": "2027-01-02T02:07:12.217991"
     },
     {
       "ticker": "ARKK",
@@ -1048,7 +1048,7 @@
         "detail": {
           "dip": 2.215,
           "range52": 6.459999999999999,
-          "momentum": 6.085
+          "momentum": 6.74
         }
       },
       "price": {
@@ -1061,13 +1061,13 @@
         "range52pct": 35.4,
         "h52": 94.82,
         "l52": 62.69,
-        "mom5": -2.17,
+        "mom5": -3.48,
         "volume": 4653016,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:10.095538"
+      "updated_at": "2027-01-02T02:05:30.659208"
     },
     {
       "ticker": "BND",
@@ -1081,7 +1081,7 @@
         "detail": {
           "dip": 1.045,
           "range52": 9.190000000000001,
-          "momentum": 5.45
+          "momentum": 5.46
         }
       },
       "price": {
@@ -1094,13 +1094,13 @@
         "range52pct": 8.1,
         "h52": 75.23,
         "l52": 69.65,
-        "mom5": -0.9,
+        "mom5": -0.92,
         "volume": 15280791,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:11.342578"
+      "updated_at": "2027-01-02T02:05:31.942567"
     },
     {
       "ticker": "AGG",
@@ -1114,7 +1114,7 @@
         "detail": {
           "dip": 1.095,
           "range52": 9.209999999999999,
-          "momentum": 5.465
+          "momentum": 5.495
         }
       },
       "price": {
@@ -1127,13 +1127,13 @@
         "range52pct": 7.9,
         "h52": 101.46,
         "l52": 93.84,
-        "mom5": -0.93,
+        "mom5": -0.99,
         "volume": 16981861,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:11.980588"
+      "updated_at": "2027-01-02T02:05:32.601299"
     },
     {
       "ticker": "TSLA",
@@ -1141,13 +1141,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.8,
-        "tech": 1.5,
+        "tech": 1.6,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 4.095,
           "range52": 4.25,
-          "momentum": 5.275
+          "momentum": 5.51
         }
       },
       "price": {
@@ -1160,13 +1160,46 @@
         "range52pct": 57.5,
         "h52": 458.34,
         "l52": 297.38,
-        "mom5": -0.55,
+        "mom5": -1.02,
         "volume": 24078697,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:46.119905"
+      "updated_at": "2027-01-02T02:06:06.359785"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 3.8,
+        "tech": 1.4,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 2.135,
+          "range52": 4.9799999999999995,
+          "momentum": 6.6
+        }
+      },
+      "price": {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "exchange": "NMS",
+        "price": 386.85,
+        "change_pct": 13.25,
+        "dip30": 4.27,
+        "range52pct": 50.2,
+        "h52": 495.0,
+        "l52": 278.0,
+        "mom5": -3.2,
+        "volume": 14133989,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2027-01-02T02:06:15.659062"
     },
     {
       "ticker": "QQQ",
@@ -1174,13 +1207,13 @@
       "risk": "etf",
       "score": {
         "total": 3.7,
-        "tech": 1.2,
+        "tech": 1.3,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.345,
           "range52": 4.84,
-          "momentum": 5.5
+          "momentum": 6.09
         }
       },
       "price": {
@@ -1193,13 +1226,13 @@
         "range52pct": 51.6,
         "h52": 762.86,
         "l52": 555.6,
-        "mom5": -1.0,
+        "mom5": -2.18,
         "volume": 33883396,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:02.453493"
+      "updated_at": "2027-01-02T02:05:22.840584"
     },
     {
       "ticker": "XLK",
@@ -1207,13 +1240,13 @@
       "risk": "etf",
       "score": {
         "total": 3.7,
-        "tech": 1.3,
+        "tech": 1.4,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.66,
           "range52": 5.26,
-          "momentum": 5.53
+          "momentum": 6.145
         }
       },
       "price": {
@@ -1226,13 +1259,13 @@
         "range52pct": 47.4,
         "h52": 203.25,
         "l52": 126.68,
-        "mom5": -1.06,
+        "mom5": -2.29,
         "volume": 8026293,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:08.151292"
+      "updated_at": "2027-01-02T02:05:28.708158"
     },
     {
       "ticker": "XLF",
@@ -1246,7 +1279,7 @@
         "detail": {
           "dip": 2.02,
           "range52": 4.16,
-          "momentum": 5.315
+          "momentum": 5.5600000000000005
         }
       },
       "price": {
@@ -1259,13 +1292,13 @@
         "range52pct": 58.4,
         "h52": 60.04,
         "l52": 47.67,
-        "mom5": -0.63,
+        "mom5": -1.12,
         "volume": 25987359,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:08.785343"
+      "updated_at": "2027-01-02T02:05:29.362971"
     },
     {
       "ticker": "VNQ",
@@ -1279,7 +1312,7 @@
         "detail": {
           "dip": 1.665,
           "range52": 4.67,
-          "momentum": 5.65
+          "momentum": 6.095
         }
       },
       "price": {
@@ -1292,13 +1325,46 @@
         "range52pct": 53.3,
         "h52": 101.8,
         "l52": 86.84,
-        "mom5": -1.3,
+        "mom5": -2.19,
         "volume": 3376159,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:12.610174"
+      "updated_at": "2027-01-02T02:05:33.260040"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "risk": "speculative",
+      "score": {
+        "total": 3.7,
+        "tech": 1.1,
+        "fund": 5.0,
+        "analyst": 5.0,
+        "detail": {
+          "dip": 2.96,
+          "range52": 2.0,
+          "momentum": 5.745
+        }
+      },
+      "price": {
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "exchange": "NMS",
+        "price": 337.33,
+        "change_pct": -4.14,
+        "dip30": 5.92,
+        "range52pct": 80.0,
+        "h52": 360.83,
+        "l52": 243.42,
+        "mom5": -1.49,
+        "volume": 26226685,
+        "market_cap": 0
+      },
+      "fundamentals": {},
+      "narrative": null,
+      "updated_at": "2027-01-02T02:05:38.481904"
     },
     {
       "ticker": "META",
@@ -1306,13 +1372,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.7,
-        "tech": 1.3,
+        "tech": 1.2,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 2.29,
           "range52": 2.95,
-          "momentum": 6.975
+          "momentum": 6.855
         }
       },
       "price": {
@@ -1325,46 +1391,13 @@
         "range52pct": 70.5,
         "h52": 779.82,
         "l52": 520.26,
-        "mom5": -3.95,
+        "mom5": -3.71,
         "volume": 14042412,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:41.477239"
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 3.7,
-        "tech": 1.3,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 2.135,
-          "range52": 4.9799999999999995,
-          "momentum": 5.27
-        }
-      },
-      "price": {
-        "ticker": "AVGO",
-        "name": "Broadcom Inc.",
-        "exchange": "NMS",
-        "price": 386.85,
-        "change_pct": 13.25,
-        "dip30": 4.27,
-        "range52pct": 50.2,
-        "h52": 495.0,
-        "l52": 278.0,
-        "mom5": -0.54,
-        "volume": 14133989,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2027-01-01T01:58:55.338223"
+      "updated_at": "2027-01-02T02:06:01.368345"
     },
     {
       "ticker": "LLY",
@@ -1378,7 +1411,7 @@
         "detail": {
           "dip": 3.565,
           "range52": 2.38,
-          "momentum": 4.81
+          "momentum": 5.095
         }
       },
       "price": {
@@ -1391,13 +1424,13 @@
         "range52pct": 76.2,
         "h52": 1475.25,
         "l52": 850.51,
-        "mom5": 0.38,
+        "mom5": -0.19,
         "volume": 1824855,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:00.022376"
+      "updated_at": "2027-01-02T02:06:20.671163"
     },
     {
       "ticker": "UNH",
@@ -1405,13 +1438,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.7,
-        "tech": 1.2,
+        "tech": 1.3,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.775,
           "range52": 5.42,
-          "momentum": 4.13
+          "momentum": 4.455
         }
       },
       "price": {
@@ -1424,13 +1457,13 @@
         "range52pct": 45.8,
         "h52": 461.62,
         "l52": 255.97,
-        "mom5": 1.74,
+        "mom5": 1.09,
         "volume": 3541646,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:10.273664"
+      "updated_at": "2027-01-02T02:07:25.974632"
     },
     {
       "ticker": "WMT",
@@ -1444,7 +1477,7 @@
         "detail": {
           "dip": 3.725,
           "range52": 3.62,
-          "momentum": 4.89
+          "momentum": 5.055
         }
       },
       "price": {
@@ -1457,13 +1490,13 @@
         "range52pct": 63.8,
         "h52": 135.16,
         "l52": 102.15,
-        "mom5": 0.22,
+        "mom5": -0.11,
         "volume": 10922076,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:24.991311"
+      "updated_at": "2027-01-02T02:07:39.703946"
     },
     {
       "ticker": "JNJ",
@@ -1471,13 +1504,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.7,
-        "tech": 1.3,
+        "tech": 1.4,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 3.505,
           "range52": 3.71,
-          "momentum": 4.475
+          "momentum": 4.82
         }
       },
       "price": {
@@ -1490,13 +1523,13 @@
         "range52pct": 62.9,
         "h52": 290.25,
         "l52": 200.91,
-        "mom5": 1.05,
+        "mom5": 0.36,
         "volume": 4575002,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:34.559632"
+      "updated_at": "2027-01-02T02:07:48.914181"
     },
     {
       "ticker": "VOO",
@@ -1510,7 +1543,7 @@
         "detail": {
           "dip": 1.15,
           "range52": 3.8200000000000003,
-          "momentum": 5.37
+          "momentum": 5.77
         }
       },
       "price": {
@@ -1523,13 +1556,13 @@
         "range52pct": 61.8,
         "h52": 718.47,
         "l52": 578.46,
-        "mom5": -0.74,
+        "mom5": -1.54,
         "volume": 8029250,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:01.724132"
+      "updated_at": "2027-01-02T02:05:22.193882"
     },
     {
       "ticker": "VTI",
@@ -1543,7 +1576,7 @@
         "detail": {
           "dip": 1.16,
           "range52": 3.85,
-          "momentum": 5.38
+          "momentum": 5.79
         }
       },
       "price": {
@@ -1556,13 +1589,13 @@
         "range52pct": 61.5,
         "h52": 385.12,
         "l52": 310.4,
-        "mom5": -0.76,
+        "mom5": -1.58,
         "volume": 5617549,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:03.084989"
+      "updated_at": "2027-01-02T02:05:23.503482"
     },
     {
       "ticker": "SPY",
@@ -1576,7 +1609,7 @@
         "detail": {
           "dip": 1.135,
           "range52": 3.8200000000000003,
-          "momentum": 5.365
+          "momentum": 5.75
         }
       },
       "price": {
@@ -1589,13 +1622,13 @@
         "range52pct": 61.8,
         "h52": 781.62,
         "l52": 629.28,
-        "mom5": -0.73,
+        "mom5": -1.5,
         "volume": 64953129,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:03.721185"
+      "updated_at": "2027-01-02T02:05:24.171061"
     },
     {
       "ticker": "IVV",
@@ -1609,7 +1642,7 @@
         "detail": {
           "dip": 1.145,
           "range52": 3.87,
-          "momentum": 5.38
+          "momentum": 5.765
         }
       },
       "price": {
@@ -1622,13 +1655,13 @@
         "range52pct": 61.3,
         "h52": 785.03,
         "l52": 632.14,
-        "mom5": -0.76,
+        "mom5": -1.53,
         "volume": 3330774,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:04.355280"
+      "updated_at": "2027-01-02T02:05:24.823291"
     },
     {
       "ticker": "SCHD",
@@ -1642,7 +1675,7 @@
         "detail": {
           "dip": 1.665,
           "range52": 2.0400000000000005,
-          "momentum": 4.74
+          "momentum": 4.985
         }
       },
       "price": {
@@ -1655,13 +1688,13 @@
         "range52pct": 79.6,
         "h52": 36.38,
         "l52": 27.28,
-        "mom5": 0.52,
+        "mom5": 0.03,
         "volume": 27054620,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:04.982231"
+      "updated_at": "2027-01-02T02:05:25.473341"
     },
     {
       "ticker": "VIG",
@@ -1669,13 +1702,13 @@
       "risk": "etf",
       "score": {
         "total": 3.6,
-        "tech": 0.9,
+        "tech": 1.0,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
           "dip": 1.155,
           "range52": 2.9299999999999997,
-          "momentum": 5.11
+          "momentum": 5.44
         }
       },
       "price": {
@@ -1688,46 +1721,13 @@
         "range52pct": 70.7,
         "h52": 253.75,
         "l52": 210.01,
-        "mom5": -0.22,
+        "mom5": -0.88,
         "volume": 1253960,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:05.609956"
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "risk": "speculative",
-      "score": {
-        "total": 3.6,
-        "tech": 1.1,
-        "fund": 5.0,
-        "analyst": 5.0,
-        "detail": {
-          "dip": 2.96,
-          "range52": 2.0,
-          "momentum": 5.615
-        }
-      },
-      "price": {
-        "ticker": "AAPL",
-        "name": "Apple Inc.",
-        "exchange": "NMS",
-        "price": 337.33,
-        "change_pct": -4.14,
-        "dip30": 5.92,
-        "range52pct": 80.0,
-        "h52": 360.83,
-        "l52": 243.42,
-        "mom5": -1.23,
-        "volume": 26226685,
-        "market_cap": 0
-      },
-      "fundamentals": {},
-      "narrative": null,
-      "updated_at": "2027-01-01T01:58:17.900481"
+      "updated_at": "2027-01-02T02:05:26.121462"
     },
     {
       "ticker": "COST",
@@ -1741,7 +1741,7 @@
         "detail": {
           "dip": 2.43,
           "range52": 2.6700000000000004,
-          "momentum": 4.825
+          "momentum": 4.77
         }
       },
       "price": {
@@ -1754,13 +1754,13 @@
         "range52pct": 73.3,
         "h52": 1123.67,
         "l52": 852.5,
-        "mom5": 0.35,
+        "mom5": 0.46,
         "volume": 1015660,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:20.277244"
+      "updated_at": "2027-01-02T02:07:35.124275"
     },
     {
       "ticker": "KO",
@@ -1774,7 +1774,7 @@
         "detail": {
           "dip": 2.47,
           "range52": 2.2,
-          "momentum": 5.02
+          "momentum": 5.185
         }
       },
       "price": {
@@ -1787,13 +1787,13 @@
         "range52pct": 78.0,
         "h52": 100.56,
         "l52": 67.27,
-        "mom5": -0.04,
+        "mom5": -0.37,
         "volume": 11063034,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:39.181210"
+      "updated_at": "2027-01-02T02:07:53.637656"
     },
     {
       "ticker": "XLE",
@@ -1807,7 +1807,7 @@
         "detail": {
           "dip": 0.705,
           "range52": 2.8900000000000006,
-          "momentum": 3.95
+          "momentum": 4.025
         }
       },
       "price": {
@@ -1820,13 +1820,13 @@
         "range52pct": 71.1,
         "h52": 70.15,
         "l52": 44.49,
-        "mom5": 2.1,
+        "mom5": 1.95,
         "volume": 21544635,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:09.479007"
+      "updated_at": "2027-01-02T02:05:30.019690"
     },
     {
       "ticker": "AMZN",
@@ -1840,7 +1840,7 @@
         "detail": {
           "dip": 0.765,
           "range52": 1.8799999999999997,
-          "momentum": 5.515
+          "momentum": 5.59
         }
       },
       "price": {
@@ -1853,13 +1853,13 @@
         "range52pct": 81.2,
         "h52": 287.2,
         "l52": 196.0,
-        "mom5": -1.03,
+        "mom5": -1.18,
         "volume": 24728419,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:32.235536"
+      "updated_at": "2027-01-02T02:05:52.196468"
     },
     {
       "ticker": "V",
@@ -1873,7 +1873,7 @@
         "detail": {
           "dip": 1.47,
           "range52": 0.9299999999999997,
-          "momentum": 5.51
+          "momentum": 5.74
         }
       },
       "price": {
@@ -1886,13 +1886,13 @@
         "range52pct": 90.7,
         "h52": 448.63,
         "l52": 293.89,
-        "mom5": -1.02,
+        "mom5": -1.48,
         "volume": 7152419,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:00.799695"
+      "updated_at": "2027-01-02T02:07:16.834330"
     },
     {
       "ticker": "MA",
@@ -1906,7 +1906,7 @@
         "detail": {
           "dip": 1.595,
           "range52": 1.0099999999999993,
-          "momentum": 5.47
+          "momentum": 5.725
         }
       },
       "price": {
@@ -1919,13 +1919,13 @@
         "range52pct": 89.9,
         "h52": 686.0,
         "l52": 464.52,
-        "mom5": -0.94,
+        "mom5": -1.45,
         "volume": 3784114,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:05.599165"
+      "updated_at": "2027-01-02T02:07:21.440551"
     },
     {
       "ticker": "PG",
@@ -1939,7 +1939,7 @@
         "detail": {
           "dip": 1.255,
           "range52": 1.3799999999999997,
-          "momentum": 5.375
+          "momentum": 5.715
         }
       },
       "price": {
@@ -1952,13 +1952,13 @@
         "range52pct": 86.2,
         "h52": 178.24,
         "l52": 137.62,
-        "mom5": -0.75,
+        "mom5": -1.43,
         "volume": 5555926,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T02:00:29.734413"
+      "updated_at": "2027-01-02T02:07:44.275875"
     },
     {
       "ticker": "BRK-B",
@@ -1972,7 +1972,7 @@
         "detail": {
           "dip": 0.37,
           "range52": 0.75,
-          "momentum": 4.755
+          "momentum": 4.865
         }
       },
       "price": {
@@ -1985,13 +1985,13 @@
         "range52pct": 92.5,
         "h52": 596.92,
         "l52": 464.01,
-        "mom5": 0.49,
+        "mom5": 0.27,
         "volume": 3524014,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:58:50.710275"
+      "updated_at": "2027-01-02T02:06:11.052514"
     },
     {
       "ticker": "SNOW",
@@ -1999,13 +1999,13 @@
       "risk": "speculative",
       "score": {
         "total": 3.4,
-        "tech": 0.3,
+        "tech": 0.5,
         "fund": 5.0,
         "analyst": 5.0,
         "detail": {
-          "dip": -0.965,
+          "dip": -0.0,
           "range52": 2.7,
-          "momentum": 1.9100000000000001
+          "momentum": 1.6099999999999999
         }
       },
       "price": {
@@ -2014,17 +2014,17 @@
         "exchange": "NYQ",
         "price": 312.8,
         "change_pct": 14.6,
-        "dip30": -1.93,
+        "dip30": -0.0,
         "range52pct": 73.0,
         "h52": 384.56,
         "l52": 118.3,
-        "mom5": 6.18,
+        "mom5": 6.78,
         "volume": 4012743,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:37.361413"
+      "updated_at": "2027-01-02T02:06:52.908731"
     },
     {
       "ticker": "PLTR",
@@ -2038,7 +2038,7 @@
         "detail": {
           "dip": 0.56,
           "range52": 0.5099999999999995,
-          "momentum": 3.835
+          "momentum": 4.35
         }
       },
       "price": {
@@ -2051,13 +2051,13 @@
         "range52pct": 94.9,
         "h52": 216.19,
         "l52": 106.37,
-        "mom5": 2.33,
+        "mom5": 1.3,
         "volume": 15073935,
         "market_cap": 0
       },
       "fundamentals": {},
       "narrative": null,
-      "updated_at": "2027-01-01T01:59:41.992066"
+      "updated_at": "2027-01-02T02:06:57.467993"
     }
   ]
 }
